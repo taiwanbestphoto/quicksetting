@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="選擇 Widget 功能"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="長按主畫面的按鈕可快速分享到桌面"
+            android:textSize="12sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="16dp" />
+
+        <!-- LINE 訊息 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LINE 訊息"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="?attr/colorPrimary"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1">
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textMsg1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 1" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textMsg2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 2" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textMsg3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 3" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textMsg4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 4" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textMsg5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 5" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textMsg6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 6" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textMsg7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 7" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textMsg8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 8" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textMsg9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 9" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textMsg10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 10" />
+            </TableRow>
+        </TableLayout>
+
+        <!-- 地點 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="地點"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#4CAF50"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1">
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioLoc1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textLoc1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="地點 1" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioLoc2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textLoc2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="地點 2" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioLoc3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textLoc3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="地點 3" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioLoc4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textLoc4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="地點 4" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioLoc5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textLoc5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="地點 5" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioLoc6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textLoc6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="地點 6" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioLoc7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textLoc7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="地點 7" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioLoc8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textLoc8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="地點 8" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioLoc9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textLoc9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="地點 9" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioLoc10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textLoc10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="地點 10" />
+            </TableRow>
+        </TableLayout>
+
+        <!-- 系統設定 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="系統設定"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FF9800"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1">
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioDeveloper"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="開發人員選項" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioNavigation"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="導航方式" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioAccessibility"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="無障礙設定" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioBacktap"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="背部輕敲" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioHotspot"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="熱點開關" />
+            </TableRow>
+        </TableLayout>
+
+        <!-- YouTube -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="YouTube"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FF0000"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1">
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioYoutube1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textYoutube1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YouTube 1" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioYoutube2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textYoutube2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YouTube 2" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioYoutube3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textYoutube3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YouTube 3" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioYoutube4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textYoutube4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YouTube 4" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioYoutube5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textYoutube5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YouTube 5" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioYoutube6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textYoutube6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YouTube 6" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioYoutube7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textYoutube7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YouTube 7" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioYoutube8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textYoutube8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YouTube 8" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioYoutube9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textYoutube9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YouTube 9" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioYoutube10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:id="@+id/textYoutube10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YouTube 10" />
+            </TableRow>
+        </TableLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnConfirm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="確認"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+
+</ScrollView>

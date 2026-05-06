@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_wifi">#4CAF50</color>
+    <color name="ic_bluetooth">#2196F3</color>
+    <color name="ic_flashlight">#FFC107</color>
+    <color name="ic_airplane">#9C27B0</color>
+    <color name="ic_battery">#4CAF50</color>
+    <color name="ic_dnd">#FF9800</color>
+    <color name="ic_rotation">#00BCD4</color>
+    <color name="ic_location">#F44336</color>
+    <color name="ic_mobile">#2196F3</color>
+    <color name="ic_screenshot">#607D8B</color>
+</resources>
