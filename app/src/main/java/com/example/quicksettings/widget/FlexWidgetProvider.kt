@@ -57,6 +57,10 @@ class FlexWidgetProvider : AppWidgetProvider() {
         const val TYPE_YOUTUBE_9 = "youtube_9"
         const val TYPE_YOUTUBE_10 = "youtube_10"
 
+        const val TYPE_COLOR_WHITE = "color_white"
+        const val TYPE_COLOR_BLUE = "color_blue"
+        const val TYPE_COLOR_RED = "color_red"
+
         fun updateWidget(context: Context, appWidgetManager: AppWidgetManager, appWidgetId: Int) {
             val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             val type = prefs.getString(KEY_WIDGET_TYPE + appWidgetId, TYPE_DEVELOPER) ?: TYPE_DEVELOPER
@@ -99,9 +103,20 @@ class FlexWidgetProvider : AppWidgetProvider() {
                 TYPE_YOUTUBE_8 -> getYouTubeName(context, 8)
                 TYPE_YOUTUBE_9 -> getYouTubeName(context, 9)
                 TYPE_YOUTUBE_10 -> getYouTubeName(context, 10)
+                TYPE_COLOR_WHITE -> "白色"
+                TYPE_COLOR_BLUE -> "藍色"
+                TYPE_COLOR_RED -> "紅色"
                 else -> "快捷設定"
             }
             views.setTextViewText(R.id.widget_name, name)
+
+            // Set background color for color widgets
+            when (type) {
+                TYPE_COLOR_WHITE -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFFFFFFF.toInt())
+                TYPE_COLOR_BLUE -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFF2196F3.toInt())
+                TYPE_COLOR_RED -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFF44336.toInt())
+                else -> {}
+            }
 
             val intent = createActionIntent(context, type)
             val pendingIntent = PendingIntent.getActivity(
@@ -152,6 +167,7 @@ class FlexWidgetProvider : AppWidgetProvider() {
                 TYPE_YOUTUBE_8 -> createYouTubeIntent(getYouTubeId(context, 8))
                 TYPE_YOUTUBE_9 -> createYouTubeIntent(getYouTubeId(context, 9))
                 TYPE_YOUTUBE_10 -> createYouTubeIntent(getYouTubeId(context, 10))
+                TYPE_COLOR_WHITE, TYPE_COLOR_BLUE, TYPE_COLOR_RED -> Intent(context, SettingsActivity::class.java)
                 else -> Intent(context, SettingsActivity::class.java)
             }.apply {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
@@ -239,7 +255,7 @@ class FlexWidgetProvider : AppWidgetProvider() {
 
         private fun getYouTubeId(context: Context, i: Int) = getPrefs(context).getString("youtube_id_$i", getDefaultYouTubeId(i)) ?: getDefaultYouTubeId(i)
 
-        private fun getYouTubeName(context: Context, i: Int) = getPrefs(context).getString("youtube_name_$i", "YouTube $i") ?: "YouTube $i"
+        private fun getYouTubeName(context: Context, i: Int) = getPrefs(context).getString("youtube_name_$i", "richlink $i") ?: "richlink $i"
 
         private fun getDefaultYouTubeId(i: Int) = when(i) {
             1 -> "dQw4w9WgXcQ"

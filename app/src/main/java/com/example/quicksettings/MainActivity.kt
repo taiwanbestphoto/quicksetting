@@ -57,7 +57,7 @@ class MainActivity : AppCompatActivity() {
 
         // YouTube 1-30 (名稱 + 影片ID)
         val youtubeSlots = (1..30).map { i ->
-            val name = prefs.getString("youtube_name_$i", "YouTube $i") ?: "YouTube $i"
+            val name = prefs.getString("youtube_name_$i", "richlink $i") ?: "richlink $i"
             val videoId = prefs.getString("youtube_id_$i", getDefaultYouTubeId(i)) ?: getDefaultYouTubeId(i)
             Pair(name, videoId)
         }
@@ -619,8 +619,8 @@ class MainActivity : AppCompatActivity() {
         layout.addView(videoInput)
 
         AlertDialog.Builder(this)
-            .setTitle("設定 YouTube $index")
-            .setMessage("貼入 YouTube 完整網址")
+            .setTitle("設定 richlink $index")
+            .setMessage("貼入 richlink 完整網址")
             .setView(layout)
             .setPositiveButton("儲存") { _, _ ->
                 val name = nameInput.text.toString().trim()

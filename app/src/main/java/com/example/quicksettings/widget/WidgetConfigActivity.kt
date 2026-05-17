@@ -55,16 +55,16 @@ class WidgetConfigActivity : Activity() {
         findViewById<TextView>(R.id.textLoc10).text = prefs.getString(SettingsActivity.getLocNameKey(10), "地點10") ?: "地點10"
 
         // YouTube 1-10
-        findViewById<TextView>(R.id.textYoutube1).text = "${prefs.getString("youtube_name_1", "YouTube 1")}: ${prefs.getString("youtube_id_1", "dQw4w9WgXcQ") ?: "dQw4w9WgXcQ"}"
-        findViewById<TextView>(R.id.textYoutube2).text = "${prefs.getString("youtube_name_2", "YouTube 2")}: ${prefs.getString("youtube_id_2", "") ?: ""}"
-        findViewById<TextView>(R.id.textYoutube3).text = "${prefs.getString("youtube_name_3", "YouTube 3")}: ${prefs.getString("youtube_id_3", "") ?: ""}"
-        findViewById<TextView>(R.id.textYoutube4).text = "${prefs.getString("youtube_name_4", "YouTube 4")}: ${prefs.getString("youtube_id_4", "") ?: ""}"
-        findViewById<TextView>(R.id.textYoutube5).text = "${prefs.getString("youtube_name_5", "YouTube 5")}: ${prefs.getString("youtube_id_5", "") ?: ""}"
-        findViewById<TextView>(R.id.textYoutube6).text = "${prefs.getString("youtube_name_6", "YouTube 6")}: ${prefs.getString("youtube_id_6", "") ?: ""}"
-        findViewById<TextView>(R.id.textYoutube7).text = "${prefs.getString("youtube_name_7", "YouTube 7")}: ${prefs.getString("youtube_id_7", "") ?: ""}"
-        findViewById<TextView>(R.id.textYoutube8).text = "${prefs.getString("youtube_name_8", "YouTube 8")}: ${prefs.getString("youtube_id_8", "") ?: ""}"
-        findViewById<TextView>(R.id.textYoutube9).text = "${prefs.getString("youtube_name_9", "YouTube 9")}: ${prefs.getString("youtube_id_9", "") ?: ""}"
-        findViewById<TextView>(R.id.textYoutube10).text = "${prefs.getString("youtube_name_10", "YouTube 10")}: ${prefs.getString("youtube_id_10", "") ?: ""}"
+        findViewById<TextView>(R.id.textYoutube1).text = "${prefs.getString("youtube_name_1", "richlink 1")}: ${prefs.getString("youtube_id_1", "dQw4w9WgXcQ") ?: "dQw4w9WgXcQ"}"
+        findViewById<TextView>(R.id.textYoutube2).text = "${prefs.getString("youtube_name_2", "richlink 2")}: ${prefs.getString("youtube_id_2", "") ?: ""}"
+        findViewById<TextView>(R.id.textYoutube3).text = "${prefs.getString("youtube_name_3", "richlink 3")}: ${prefs.getString("youtube_id_3", "") ?: ""}"
+        findViewById<TextView>(R.id.textYoutube4).text = "${prefs.getString("youtube_name_4", "richlink 4")}: ${prefs.getString("youtube_id_4", "") ?: ""}"
+        findViewById<TextView>(R.id.textYoutube5).text = "${prefs.getString("youtube_name_5", "richlink 5")}: ${prefs.getString("youtube_id_5", "") ?: ""}"
+        findViewById<TextView>(R.id.textYoutube6).text = "${prefs.getString("youtube_name_6", "richlink 6")}: ${prefs.getString("youtube_id_6", "") ?: ""}"
+        findViewById<TextView>(R.id.textYoutube7).text = "${prefs.getString("youtube_name_7", "richlink 7")}: ${prefs.getString("youtube_id_7", "") ?: ""}"
+        findViewById<TextView>(R.id.textYoutube8).text = "${prefs.getString("youtube_name_8", "richlink 8")}: ${prefs.getString("youtube_id_8", "") ?: ""}"
+        findViewById<TextView>(R.id.textYoutube9).text = "${prefs.getString("youtube_name_9", "richlink 9")}: ${prefs.getString("youtube_id_9", "") ?: ""}"
+        findViewById<TextView>(R.id.textYoutube10).text = "${prefs.getString("youtube_name_10", "richlink 10")}: ${prefs.getString("youtube_id_10", "") ?: ""}"
 
         findViewById<com.google.android.material.button.MaterialButton>(R.id.btnConfirm).setOnClickListener {
             confirmSelection()
@@ -108,6 +108,9 @@ class WidgetConfigActivity : Activity() {
             findViewById<RadioButton>(R.id.radioYoutube8).isChecked -> R.id.radioYoutube8
             findViewById<RadioButton>(R.id.radioYoutube9).isChecked -> R.id.radioYoutube9
             findViewById<RadioButton>(R.id.radioYoutube10).isChecked -> R.id.radioYoutube10
+            findViewById<RadioButton>(R.id.radioColorWhite).isChecked -> R.id.radioColorWhite
+            findViewById<RadioButton>(R.id.radioColorBlue).isChecked -> R.id.radioColorBlue
+            findViewById<RadioButton>(R.id.radioColorRed).isChecked -> R.id.radioColorRed
             else -> -1
         }
 
@@ -152,6 +155,9 @@ class WidgetConfigActivity : Activity() {
             R.id.radioYoutube8 -> FlexWidgetProvider.TYPE_YOUTUBE_8
             R.id.radioYoutube9 -> FlexWidgetProvider.TYPE_YOUTUBE_9
             R.id.radioYoutube10 -> FlexWidgetProvider.TYPE_YOUTUBE_10
+            R.id.radioColorWhite -> FlexWidgetProvider.TYPE_COLOR_WHITE
+            R.id.radioColorBlue -> FlexWidgetProvider.TYPE_COLOR_BLUE
+            R.id.radioColorRed -> FlexWidgetProvider.TYPE_COLOR_RED
             else -> FlexWidgetProvider.TYPE_DEVELOPER
         }
 
