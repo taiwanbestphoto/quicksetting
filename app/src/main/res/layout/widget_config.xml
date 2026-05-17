@@ -37,50 +37,64 @@
             android:layout_marginTop="16dp"
             android:layout_marginBottom="4dp" />
 
-        <TableLayout
+        <GridLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:stretchColumns="1">
+            android:columnCount="3"
+            android:rowCount="1">
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
                 <RadioButton
                     android:id="@+id/radioColorWhite"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textColorWhite"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="白色 Widget" />
-            </TableRow>
+                    android:text="白色" />
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
                 <RadioButton
                     android:id="@+id/radioColorBlue"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textColorBlue"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="藍色 Widget" />
-            </TableRow>
+                    android:text="藍色" />
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
                 <RadioButton
                     android:id="@+id/radioColorRed"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textColorRed"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="紅色 Widget" />
-            </TableRow>
-        </TableLayout>
+                    android:text="紅色" />
+            </LinearLayout>
+
+        </GridLayout>
 
         
 
