@@ -9,10 +9,8 @@ import android.content.pm.PackageManager
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.content.FileProvider
 import com.example.quicksettings.databinding.ActivitySettingsBinding
 import org.json.JSONObject
-import java.io.File
 
 class SettingsActivity : AppCompatActivity() {
 
@@ -48,10 +46,6 @@ class SettingsActivity : AppCompatActivity() {
     }
 
     private fun setupListeners() {
-        binding.btnSave.setOnClickListener {
-            saveSettings()
-        }
-
         binding.btnBack.setOnClickListener {
             finish()
         }
@@ -64,13 +58,12 @@ class SettingsActivity : AppCompatActivity() {
             exportSettings()
         }
 
-        binding.btnInstallApk.setOnClickListener {
-            installApkToPhone()
+        binding.btnImportSettings.setOnClickListener {
+            importSettings()
         }
     }
 
     private fun setupDebugSection() {
-        // 初始化 Debug 開關狀態
         binding.switchDebug.isChecked = DebugLog.isEnabled()
         updateDebugContentVisibility()
 
@@ -107,7 +100,6 @@ class SettingsActivity : AppCompatActivity() {
         } else {
             android.view.View.GONE
         }
-        // 如果開啟，刷新 Log 顯示
         if (binding.switchDebug.isChecked) {
             binding.editLog.setText(DebugLog.getLogText())
         }
@@ -115,7 +107,6 @@ class SettingsActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
-        // 如果 Debug 模式開啟，刷新 Log
         if (binding.switchDebug.isChecked) {
             binding.editLog.setText(DebugLog.getLogText())
         }
@@ -123,15 +114,7 @@ class SettingsActivity : AppCompatActivity() {
 
     override fun onPause() {
         super.onPause()
-        // 離開時保存 Log
         DebugLog.saveLog(this)
-    }
-
-
-    private fun saveSettings() {
-        // Settings are now edited via long-press on main screen
-        // This button is kept for compatibility but does nothing
-        Toast.makeText(this, "編輯請長按主畫面按鈕", Toast.LENGTH_SHORT).show()
     }
 
     private fun showAboutDialog() {
@@ -149,9 +132,8 @@ class SettingsActivity : AppCompatActivity() {
             建置時間：$buildTime
 
             功能：
-            • 10 個 YouTube 捷徑
-            • 10 個 LINE 訊息快捷
-            • 10 個地點捷徑
+            • 30 個 richlink 捷徑
+            • 15 個 LINE 訊息快捷
             • 7 個系統設定快捷
 
             適用：Xiaomi HyperOS 3
@@ -168,14 +150,14 @@ class SettingsActivity : AppCompatActivity() {
         try {
             val data = JSONObject()
 
-            // LINE 訊息
+            // LINE 訊息 1-15
             val lineMsgs = JSONObject()
-            for (i in 1..10) {
+            for (i in 1..15) {
                 lineMsgs.put("msg_$i", prefs.getString(getLineMsgKey(i), "") ?: "")
             }
             data.put("line_messages", lineMsgs)
 
-            // 地點
+            // 地點（保留匯出結構）
             val locations = JSONObject()
             for (i in 1..10) {
                 val loc = JSONObject()
@@ -187,9 +169,9 @@ class SettingsActivity : AppCompatActivity() {
             }
             data.put("locations", locations)
 
-            // YouTube
+            // richlink 1-30
             val youtube = JSONObject()
-            for (i in 1..10) {
+            for (i in 1..30) {
                 val yt = JSONObject()
                 yt.put("name", prefs.getString("youtube_name_$i", "") ?: "")
                 yt.put("id", prefs.getString("youtube_id_$i", "") ?: "")
@@ -210,39 +192,61 @@ class SettingsActivity : AppCompatActivity() {
         }
     }
 
-    private fun installApkToPhone() {
+    private fun importSettings() {
         try {
-            val apkFile = File(cacheDir, "app-debug.apk")
+            val clipboard = getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+            val clipData = clipboard.primaryClip
+            if (clipData == null || clipData.itemCount == 0) {
+                Toast.makeText(this, "剪貼簿是空的", Toast.LENGTH_SHORT).show()
+                return
+            }
+            val jsonText = clipData.getItemAt(0).text.toString()
+            val data = JSONObject(jsonText)
 
-            // 如果快取中沒有，下載最新
-            if (!apkFile.exists() || apkFile.length() == 0L) {
-                // 複製 APK 到快取
-                val srcApk = File(filesDir.parent, "app/build/outputs/apk/debug/app-debug.apk")
-                if (srcApk.exists()) {
-                    srcApk.copyTo(apkFile, overwrite = true)
-                } else {
-                    Toast.makeText(this, "APK 不存在，請先建置", Toast.LENGTH_SHORT).show()
-                    return
+            // LINE 訊息
+            val lineMsgs = data.optJSONObject("line_messages")
+            if (lineMsgs != null) {
+                for (i in 1..15) {
+                    val msg = lineMsgs.optString("msg_$i", "")
+                    prefs.edit().putString(getLineMsgKey(i), msg).apply()
                 }
             }
 
-            val apkUri = FileProvider.getUriForFile(
-                this,
-                "${packageName}.fileprovider",
-                apkFile
-            )
-
-            val shareIntent = Intent(Intent.ACTION_SEND).apply {
-                type = "application/vnd.android.package-archive"
-                putExtra(Intent.EXTRA_STREAM, apkUri)
-                addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+            // 地點
+            val locations = data.optJSONObject("locations")
+            if (locations != null) {
+                for (i in 1..10) {
+                    val loc = locations.optJSONObject("loc_$i")
+                    if (loc != null) {
+                        prefs.edit()
+                            .putString(getLocNameKey(i), loc.optString("name", ""))
+                            .putString(getLocLatKey(i), loc.optString("lat", ""))
+                            .putString(getLocLngKey(i), loc.optString("lng", ""))
+                            .putString(getLocAddrKey(i), loc.optString("addr", ""))
+                            .apply()
+                    }
+                }
             }
 
-            startActivity(Intent.createChooser(shareIntent, "安裝到手機"))
+            // richlink
+            val youtube = data.optJSONObject("youtube")
+            if (youtube != null) {
+                for (i in 1..30) {
+                    val yt = youtube.optJSONObject("yt_$i")
+                    if (yt != null) {
+                        prefs.edit()
+                            .putString("youtube_name_$i", yt.optString("name", ""))
+                            .putString("youtube_id_$i", yt.optString("id", ""))
+                            .apply()
+                    }
+                }
+            }
 
+            Toast.makeText(this, "已從剪貼簿匯入設定", Toast.LENGTH_SHORT).show()
+            DebugLog.i("SettingsActivity", "Settings imported from clipboard")
         } catch (e: Exception) {
-            Toast.makeText(this, "無法分享 APK: ${e.message}", Toast.LENGTH_LONG).show()
-            DebugLog.e("SettingsActivity", "Install share failed", e)
+            Toast.makeText(this, "匯入失敗: ${e.message}", Toast.LENGTH_SHORT).show()
+            DebugLog.e("SettingsActivity", "Import failed", e)
         }
     }
 }

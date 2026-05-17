@@ -145,18 +145,7 @@
 
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- 匯出 Markdown 按鈕 -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnExportMarkdown"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="匯出 Markdown"
-            android:textSize="16sp"
-            android:layout_marginBottom="12dp"
-            app:cornerRadius="12dp"
-            style="@style/Widget.Material3.Button.TonalButton" />
-
-        <!-- 匯出設定 / 安裝按鈕 -->
+        <!-- 匯入/匯出 JSON -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -168,34 +157,24 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="匯出設定"
+                android:text="匯出 JSON"
                 android:textSize="14sp"
                 android:layout_marginEnd="4dp"
                 app:cornerRadius="12dp"
                 style="@style/Widget.Material3.Button.TonalButton" />
 
             <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnInstallApk"
+                android:id="@+id/btnImportSettings"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="安裝到手機"
+                android:text="匯入 JSON"
                 android:textSize="14sp"
                 android:layout_marginStart="4dp"
                 app:cornerRadius="12dp"
-                style="@style/Widget.Material3.Button" />
+                style="@style/Widget.Material3.Button.TonalButton" />
 
         </LinearLayout>
-
-        <!-- 儲存按鈕 -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnSave"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="儲存設定"
-            android:textSize="16sp"
-            android:layout_marginBottom="12dp"
-            app:cornerRadius="12dp" />
 
         <!-- 關於按鈕 -->
         <com.google.android.material.button.MaterialButton
