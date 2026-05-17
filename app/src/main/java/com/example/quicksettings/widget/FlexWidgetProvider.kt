@@ -60,12 +60,26 @@ class FlexWidgetProvider : AppWidgetProvider() {
             val type = prefs.getString(KEY_WIDGET_TYPE + appWidgetId, TYPE_DEVELOPER) ?: TYPE_DEVELOPER
 
             val layoutRes = when (type) {
-                TYPE_COLOR_WHITE -> R.layout.widget_button_white
-                TYPE_COLOR_BLUE -> R.layout.widget_button_blue
-                TYPE_COLOR_RED -> R.layout.widget_button_red
                 else -> R.layout.widget_button
             }
             val views = RemoteViews(context.packageName, layoutRes)
+
+            // Apply background color programmatically for all widget types
+            when (type) {
+                TYPE_COLOR_WHITE -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFFFFFFF.toInt())
+                TYPE_COLOR_BLUE -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFF2196F3.toInt())
+                TYPE_COLOR_RED -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFF44336.toInt())
+                TYPE_LINE_MSG_1, TYPE_LINE_MSG_2, TYPE_LINE_MSG_3, TYPE_LINE_MSG_4, TYPE_LINE_MSG_5,
+                TYPE_LINE_MSG_6, TYPE_LINE_MSG_7, TYPE_LINE_MSG_8, TYPE_LINE_MSG_9, TYPE_LINE_MSG_10,
+                TYPE_LINE_MSG_11, TYPE_LINE_MSG_12, TYPE_LINE_MSG_13, TYPE_LINE_MSG_14, TYPE_LINE_MSG_15 ->
+                    views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFC8E6C9.toInt())
+                TYPE_DEVELOPER, TYPE_NAVIGATION, TYPE_ACCESSIBILITY, TYPE_BACKTAP, TYPE_HOTSPOT ->
+                    views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFFFCDD2.toInt())
+                TYPE_YOUTUBE_1, TYPE_YOUTUBE_2, TYPE_YOUTUBE_3, TYPE_YOUTUBE_4, TYPE_YOUTUBE_5,
+                TYPE_YOUTUBE_6, TYPE_YOUTUBE_7, TYPE_YOUTUBE_8, TYPE_YOUTUBE_9, TYPE_YOUTUBE_10 ->
+                    views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFFFCDD2.toInt())
+                else -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFFFCDD2.toInt())
+            }
 
             val name = when (type) {
                 TYPE_LINE_MSG_1 -> getLineMsg(context, 1)
