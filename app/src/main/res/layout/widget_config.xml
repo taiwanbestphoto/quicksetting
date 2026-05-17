@@ -171,154 +171,73 @@
                     android:layout_height="wrap_content"
                     android:text="LINE 訊息 10" />
             </TableRow>
-        </TableLayout>
-
-        <!-- 地點 -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="地點"
-            android:textSize="14sp"
-            android:textStyle="bold"
-            android:textColor="#4CAF50"
-            android:layout_marginTop="16dp"
-            android:layout_marginBottom="4dp" />
-
-        <TableLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:stretchColumns="1">
 
             <TableRow android:padding="4dp">
                 <RadioButton
-                    android:id="@+id/radioLoc1"
+                    android:id="@+id/radioMsg11"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingEnd="8dp" />
                 <TextView
-                    android:id="@+id/textLoc1"
+                    android:id="@+id/textMsg11"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="地點 1" />
+                    android:text="LINE 訊息 11" />
             </TableRow>
 
             <TableRow android:padding="4dp">
                 <RadioButton
-                    android:id="@+id/radioLoc2"
+                    android:id="@+id/radioMsg12"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingEnd="8dp" />
                 <TextView
-                    android:id="@+id/textLoc2"
+                    android:id="@+id/textMsg12"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="地點 2" />
+                    android:text="LINE 訊息 12" />
             </TableRow>
 
             <TableRow android:padding="4dp">
                 <RadioButton
-                    android:id="@+id/radioLoc3"
+                    android:id="@+id/radioMsg13"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingEnd="8dp" />
                 <TextView
-                    android:id="@+id/textLoc3"
+                    android:id="@+id/textMsg13"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="地點 3" />
+                    android:text="LINE 訊息 13" />
             </TableRow>
 
             <TableRow android:padding="4dp">
                 <RadioButton
-                    android:id="@+id/radioLoc4"
+                    android:id="@+id/radioMsg14"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingEnd="8dp" />
                 <TextView
-                    android:id="@+id/textLoc4"
+                    android:id="@+id/textMsg14"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="地點 4" />
+                    android:text="LINE 訊息 14" />
             </TableRow>
 
             <TableRow android:padding="4dp">
                 <RadioButton
-                    android:id="@+id/radioLoc5"
+                    android:id="@+id/radioMsg15"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingEnd="8dp" />
                 <TextView
-                    android:id="@+id/textLoc5"
+                    android:id="@+id/textMsg15"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="地點 5" />
-            </TableRow>
-
-            <TableRow android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioLoc6"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
-                <TextView
-                    android:id="@+id/textLoc6"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="地點 6" />
-            </TableRow>
-
-            <TableRow android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioLoc7"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
-                <TextView
-                    android:id="@+id/textLoc7"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="地點 7" />
-            </TableRow>
-
-            <TableRow android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioLoc8"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
-                <TextView
-                    android:id="@+id/textLoc8"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="地點 8" />
-            </TableRow>
-
-            <TableRow android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioLoc9"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
-                <TextView
-                    android:id="@+id/textLoc9"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="地點 9" />
-            </TableRow>
-
-            <TableRow android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioLoc10"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
-                <TextView
-                    android:id="@+id/textLoc10"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="地點 10" />
+                    android:text="LINE 訊息 15" />
             </TableRow>
         </TableLayout>
+
 
         <!-- 系統設定 -->
         <TextView

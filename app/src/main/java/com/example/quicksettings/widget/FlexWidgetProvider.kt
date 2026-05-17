@@ -28,17 +28,11 @@ class FlexWidgetProvider : AppWidgetProvider() {
         const val TYPE_LINE_MSG_8 = "line_msg_8"
         const val TYPE_LINE_MSG_9 = "line_msg_9"
         const val TYPE_LINE_MSG_10 = "line_msg_10"
-
-        const val TYPE_LOC_1 = "loc_1"
-        const val TYPE_LOC_2 = "loc_2"
-        const val TYPE_LOC_3 = "loc_3"
-        const val TYPE_LOC_4 = "loc_4"
-        const val TYPE_LOC_5 = "loc_5"
-        const val TYPE_LOC_6 = "loc_6"
-        const val TYPE_LOC_7 = "loc_7"
-        const val TYPE_LOC_8 = "loc_8"
-        const val TYPE_LOC_9 = "loc_9"
-        const val TYPE_LOC_10 = "loc_10"
+        const val TYPE_LINE_MSG_11 = "line_msg_11"
+        const val TYPE_LINE_MSG_12 = "line_msg_12"
+        const val TYPE_LINE_MSG_13 = "line_msg_13"
+        const val TYPE_LINE_MSG_14 = "line_msg_14"
+        const val TYPE_LINE_MSG_15 = "line_msg_15"
 
         const val TYPE_DEVELOPER = "developer"
         const val TYPE_NAVIGATION = "navigation"
@@ -84,16 +78,11 @@ class FlexWidgetProvider : AppWidgetProvider() {
                 TYPE_LINE_MSG_8 -> getLineMsg(context, 8)
                 TYPE_LINE_MSG_9 -> getLineMsg(context, 9)
                 TYPE_LINE_MSG_10 -> getLineMsg(context, 10)
-                TYPE_LOC_1 -> getLocName(context, 1)
-                TYPE_LOC_2 -> getLocName(context, 2)
-                TYPE_LOC_3 -> getLocName(context, 3)
-                TYPE_LOC_4 -> getLocName(context, 4)
-                TYPE_LOC_5 -> getLocName(context, 5)
-                TYPE_LOC_6 -> getLocName(context, 6)
-                TYPE_LOC_7 -> getLocName(context, 7)
-                TYPE_LOC_8 -> getLocName(context, 8)
-                TYPE_LOC_9 -> getLocName(context, 9)
-                TYPE_LOC_10 -> getLocName(context, 10)
+                TYPE_LINE_MSG_11 -> getLineMsg(context, 11)
+                TYPE_LINE_MSG_12 -> getLineMsg(context, 12)
+                TYPE_LINE_MSG_13 -> getLineMsg(context, 13)
+                TYPE_LINE_MSG_14 -> getLineMsg(context, 14)
+                TYPE_LINE_MSG_15 -> getLineMsg(context, 15)
                 TYPE_DEVELOPER -> "開發人員"
                 TYPE_NAVIGATION -> "導航方式"
                 TYPE_ACCESSIBILITY -> "無障礙"
@@ -140,16 +129,11 @@ class FlexWidgetProvider : AppWidgetProvider() {
                 TYPE_LINE_MSG_8 -> createLineMsgIntent(getLineMsg(context, 8))
                 TYPE_LINE_MSG_9 -> createLineMsgIntent(getLineMsg(context, 9))
                 TYPE_LINE_MSG_10 -> createLineMsgIntent(getLineMsg(context, 10))
-                TYPE_LOC_1 -> createLocIntent(getLocLat(context, 1), getLocLng(context, 1))
-                TYPE_LOC_2 -> createLocIntent(getLocLat(context, 2), getLocLng(context, 2))
-                TYPE_LOC_3 -> createLocIntent(getLocLat(context, 3), getLocLng(context, 3))
-                TYPE_LOC_4 -> createLocIntent(getLocLat(context, 4), getLocLng(context, 4))
-                TYPE_LOC_5 -> createLocIntent(getLocLat(context, 5), getLocLng(context, 5))
-                TYPE_LOC_6 -> createLocIntent(getLocLat(context, 6), getLocLng(context, 6))
-                TYPE_LOC_7 -> createLocIntent(getLocLat(context, 7), getLocLng(context, 7))
-                TYPE_LOC_8 -> createLocIntent(getLocLat(context, 8), getLocLng(context, 8))
-                TYPE_LOC_9 -> createLocIntent(getLocLat(context, 9), getLocLng(context, 9))
-                TYPE_LOC_10 -> createLocIntent(getLocLat(context, 10), getLocLng(context, 10))
+                TYPE_LINE_MSG_11 -> createLineMsgIntent(getLineMsg(context, 11))
+                TYPE_LINE_MSG_12 -> createLineMsgIntent(getLineMsg(context, 12))
+                TYPE_LINE_MSG_13 -> createLineMsgIntent(getLineMsg(context, 13))
+                TYPE_LINE_MSG_14 -> createLineMsgIntent(getLineMsg(context, 14))
+                TYPE_LINE_MSG_15 -> createLineMsgIntent(getLineMsg(context, 15))
                 TYPE_DEVELOPER -> createDeveloperIntent()
                 TYPE_NAVIGATION -> createNavigationIntent()
                 TYPE_ACCESSIBILITY -> createAccessibilityIntent()
