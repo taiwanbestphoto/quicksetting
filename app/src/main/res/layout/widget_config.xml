@@ -86,6 +86,7 @@
 
 
         <!-- YouTube -->
+        <!-- richlink -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -96,401 +97,524 @@
             android:layout_marginTop="16dp"
             android:layout_marginBottom="4dp" />
 
-        <TableLayout
+        <GridLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:stretchColumns="1">
+            android:columnCount="3"
+            android:rowCount="10">
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube1"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube1"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 1" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube2"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube2"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 2" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube3"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube3"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 3" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube4"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube4"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 4" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube5"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube5"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 5" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube6"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube6"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 6" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube7"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube7"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 7" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube8"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube8"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 8" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube9"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube9"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 9" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube10"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube10"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 10" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube11"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube11"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 11" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube12"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube12"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 12" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube13"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube13"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 13" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube14"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube14"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 14" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube15"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube15"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 15" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube16"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube16"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 16" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube17"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube17"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 17" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube18"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube18"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 18" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube19"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube19"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 19" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube20"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube20"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 20" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube21"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube21"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 21" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube22"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube22"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 22" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube23"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube23"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 23" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube24"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube24"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 24" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube25"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube25"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 25" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube26"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube26"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 26" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube27"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube27"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 27" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube28"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube28"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 28" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube29"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube29"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 29" />
-            </TableRow>
+            </LinearLayout>
 
-            <TableRow android:padding="4dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="2dp">
                 <RadioButton
                     android:id="@+id/radioYoutube30"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
+                    android:layout_height="wrap_content" />
                 <TextView
                     android:id="@+id/textYoutube30"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="richlink 30" />
-            </TableRow>
-        </TableLayout>
+            </LinearLayout>
+
+        </GridLayout>
+
 
         
 
