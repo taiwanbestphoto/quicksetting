@@ -65,7 +65,13 @@ class FlexWidgetProvider : AppWidgetProvider() {
             val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             val type = prefs.getString(KEY_WIDGET_TYPE + appWidgetId, TYPE_DEVELOPER) ?: TYPE_DEVELOPER
 
-            val views = RemoteViews(context.packageName, R.layout.widget_button)
+            val layoutRes = when (type) {
+                TYPE_COLOR_WHITE -> R.layout.widget_button_white
+                TYPE_COLOR_BLUE -> R.layout.widget_button_blue
+                TYPE_COLOR_RED -> R.layout.widget_button_red
+                else -> R.layout.widget_button
+            }
+            val views = RemoteViews(context.packageName, layoutRes)
 
             val name = when (type) {
                 TYPE_LINE_MSG_1 -> getLineMsg(context, 1)
@@ -109,14 +115,6 @@ class FlexWidgetProvider : AppWidgetProvider() {
                 else -> "快捷設定"
             }
             views.setTextViewText(R.id.widget_name, name)
-
-            // Set background color for color widgets
-            when (type) {
-                TYPE_COLOR_WHITE -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFFFFFFF.toInt())
-                TYPE_COLOR_BLUE -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFF2196F3.toInt())
-                TYPE_COLOR_RED -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFF44336.toInt())
-                else -> {}
-            }
 
             val intent = createActionIntent(context, type)
             val pendingIntent = PendingIntent.getActivity(
