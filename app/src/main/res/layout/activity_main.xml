@@ -81,7 +81,7 @@
                         android:id="@+id/textYoutube1"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="YouTube 1"
+                        android:text="richlink 1"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -115,7 +115,7 @@
                         android:id="@+id/textYoutube2"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="YouTube 2"
+                        android:text="richlink 2"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -149,7 +149,7 @@
                         android:id="@+id/textYoutube3"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="YouTube 3"
+                        android:text="richlink 3"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -183,7 +183,7 @@
                         android:id="@+id/textYoutube4"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="YouTube 4"
+                        android:text="richlink 4"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -217,7 +217,7 @@
                         android:id="@+id/textYoutube5"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="YouTube 5"
+                        android:text="richlink 5"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -251,7 +251,7 @@
                         android:id="@+id/textYoutube6"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="YouTube 6"
+                        android:text="richlink 6"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -285,7 +285,7 @@
                         android:id="@+id/textYoutube7"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="YouTube 7"
+                        android:text="richlink 7"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -319,7 +319,7 @@
                         android:id="@+id/textYoutube8"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="YouTube 8"
+                        android:text="richlink 8"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -353,7 +353,7 @@
                         android:id="@+id/textYoutube9"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="YouTube 9"
+                        android:text="richlink 9"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -387,7 +387,687 @@
                         android:id="@+id/textYoutube10"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="YouTube 10"
+                        android:text="richlink 10"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 11 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube11"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 11"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 12 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube12"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube12"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 12"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 13 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube13"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube13"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 13"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 14 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube14"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube14"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 14"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 15 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube15"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube15"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 15"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 16 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube16"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube16"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 16"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 17 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube17"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube17"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 17"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 18 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube18"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube18"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 18"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 19 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube19"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube19"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 19"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 20 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube20"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube20"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 20"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 21 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube21"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube21"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 21"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 22 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube22"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube22"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 22"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 23 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube23"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube23"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 23"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 24 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube24"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube24"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 24"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 25 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube25"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube25"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 25"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 26 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube26"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube26"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 26"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 27 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube27"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube27"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 27"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 28 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube28"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube28"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 28"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 29 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube29"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube29"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 29"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:gravity="center"
+                        android:maxLines="2" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- YouTube 30 -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardYoutube30"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="4dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFCDD2">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <TextView
+                        android:id="@+id/textYoutube30"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="richlink 30"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -800,9 +1480,9 @@
 
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- 地點 1-5 (第三行) -->
+            <!-- LINE 訊息 11-15 -->
             <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardLocation1"
+                android:id="@+id/cardLineMsg11"
                 android:layout_width="0dp"
                 android:layout_height="70dp"
                 android:layout_columnWeight="1"
@@ -810,7 +1490,7 @@
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#E8F5E9">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -819,18 +1499,11 @@
                     android:gravity="center"
                     android:padding="4dp">
 
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_location"
-                        android:contentDescription="@string/tile_icon" />
-
                     <TextView
-                        android:id="@+id/textLocation1"
+                        android:id="@+id/textLineMsg11"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="地點1"
+                        android:text="訊息11"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -842,7 +1515,7 @@
             </com.google.android.material.card.MaterialCardView>
 
             <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardLocation2"
+                android:id="@+id/cardLineMsg12"
                 android:layout_width="0dp"
                 android:layout_height="70dp"
                 android:layout_columnWeight="1"
@@ -850,7 +1523,7 @@
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#E8F5E9">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -859,18 +1532,11 @@
                     android:gravity="center"
                     android:padding="4dp">
 
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_location"
-                        android:contentDescription="@string/tile_icon" />
-
                     <TextView
-                        android:id="@+id/textLocation2"
+                        android:id="@+id/textLineMsg12"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="地點2"
+                        android:text="訊息12"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -882,7 +1548,7 @@
             </com.google.android.material.card.MaterialCardView>
 
             <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardLocation3"
+                android:id="@+id/cardLineMsg13"
                 android:layout_width="0dp"
                 android:layout_height="70dp"
                 android:layout_columnWeight="1"
@@ -890,7 +1556,7 @@
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#E8F5E9">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -899,18 +1565,11 @@
                     android:gravity="center"
                     android:padding="4dp">
 
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_location"
-                        android:contentDescription="@string/tile_icon" />
-
                     <TextView
-                        android:id="@+id/textLocation3"
+                        android:id="@+id/textLineMsg13"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="地點3"
+                        android:text="訊息13"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -922,7 +1581,7 @@
             </com.google.android.material.card.MaterialCardView>
 
             <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardLocation4"
+                android:id="@+id/cardLineMsg14"
                 android:layout_width="0dp"
                 android:layout_height="70dp"
                 android:layout_columnWeight="1"
@@ -930,7 +1589,7 @@
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#E8F5E9">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -939,18 +1598,11 @@
                     android:gravity="center"
                     android:padding="4dp">
 
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_location"
-                        android:contentDescription="@string/tile_icon" />
-
                     <TextView
-                        android:id="@+id/textLocation4"
+                        android:id="@+id/textLineMsg14"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="地點4"
+                        android:text="訊息14"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -962,7 +1614,7 @@
             </com.google.android.material.card.MaterialCardView>
 
             <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardLocation5"
+                android:id="@+id/cardLineMsg15"
                 android:layout_width="0dp"
                 android:layout_height="70dp"
                 android:layout_columnWeight="1"
@@ -970,7 +1622,7 @@
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#E8F5E9">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -979,18 +1631,11 @@
                     android:gravity="center"
                     android:padding="4dp">
 
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_location"
-                        android:contentDescription="@string/tile_icon" />
-
                     <TextView
-                        android:id="@+id/textLocation5"
+                        android:id="@+id/textLineMsg15"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="地點5"
+                        android:text="訊息15"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         android:textColor="?android:attr/textColorPrimary"
@@ -1001,206 +1646,6 @@
 
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- 地點 6-10 (第四行) -->
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardLocation6"
-                android:layout_width="0dp"
-                android:layout_height="70dp"
-                android:layout_columnWeight="1"
-                android:layout_rowWeight="1"
-                android:layout_margin="4dp"
-                app:cardElevation="2dp"
-                app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#E8F5E9">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical"
-                    android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_location"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
-                        android:id="@+id/textLocation6"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="地點6"
-                        android:textSize="11sp"
-                        android:textStyle="bold"
-                        android:textColor="?android:attr/textColorPrimary"
-                        android:gravity="center"
-                        android:maxLines="2" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
-
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardLocation7"
-                android:layout_width="0dp"
-                android:layout_height="70dp"
-                android:layout_columnWeight="1"
-                android:layout_rowWeight="1"
-                android:layout_margin="4dp"
-                app:cardElevation="2dp"
-                app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#E8F5E9">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical"
-                    android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_location"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
-                        android:id="@+id/textLocation7"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="地點7"
-                        android:textSize="11sp"
-                        android:textStyle="bold"
-                        android:textColor="?android:attr/textColorPrimary"
-                        android:gravity="center"
-                        android:maxLines="2" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
-
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardLocation8"
-                android:layout_width="0dp"
-                android:layout_height="70dp"
-                android:layout_columnWeight="1"
-                android:layout_rowWeight="1"
-                android:layout_margin="4dp"
-                app:cardElevation="2dp"
-                app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#E8F5E9">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical"
-                    android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_location"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
-                        android:id="@+id/textLocation8"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="地點8"
-                        android:textSize="11sp"
-                        android:textStyle="bold"
-                        android:textColor="?android:attr/textColorPrimary"
-                        android:gravity="center"
-                        android:maxLines="2" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
-
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardLocation9"
-                android:layout_width="0dp"
-                android:layout_height="70dp"
-                android:layout_columnWeight="1"
-                android:layout_rowWeight="1"
-                android:layout_margin="4dp"
-                app:cardElevation="2dp"
-                app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#E8F5E9">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical"
-                    android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_location"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
-                        android:id="@+id/textLocation9"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="地點9"
-                        android:textSize="11sp"
-                        android:textStyle="bold"
-                        android:textColor="?android:attr/textColorPrimary"
-                        android:gravity="center"
-                        android:maxLines="2" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
-
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardLocation10"
-                android:layout_width="0dp"
-                android:layout_height="70dp"
-                android:layout_columnWeight="1"
-                android:layout_rowWeight="1"
-                android:layout_margin="4dp"
-                app:cardElevation="2dp"
-                app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#E8F5E9">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical"
-                    android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_location"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
-                        android:id="@+id/textLocation10"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="地點10"
-                        android:textSize="11sp"
-                        android:textStyle="bold"
-                        android:textColor="?android:attr/textColorPrimary"
-                        android:gravity="center"
-                        android:maxLines="2" />
-
-                </LinearLayout>
-
-            </com.google.android.material.card.MaterialCardView>
 
             <!-- 開發人員選項 -->
             <com.google.android.material.card.MaterialCardView

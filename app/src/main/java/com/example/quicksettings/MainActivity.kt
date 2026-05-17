@@ -50,23 +50,13 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun loadAndBindData() {
-        // LINE 訊息 1-10
-        val lineMsgs = (1..10).map { i ->
+        // LINE 訊息 1-15
+        val lineMsgs = (1..15).map { i ->
             prefs.getString(SettingsActivity.getLineMsgKey(i), getDefaultLineMsg(i)) ?: getDefaultLineMsg(i)
         }
 
-        // 地點 1-10
-        val locations = (1..10).map { i ->
-            Location(
-                prefs.getString(SettingsActivity.getLocNameKey(i), getDefaultLocName(i)) ?: getDefaultLocName(i),
-                prefs.getString(SettingsActivity.getLocLatKey(i), getDefaultLocLat(i))?.toDoubleOrNull() ?: 0.0,
-                prefs.getString(SettingsActivity.getLocLngKey(i), getDefaultLocLng(i))?.toDoubleOrNull() ?: 0.0,
-                prefs.getString(SettingsActivity.getLocAddrKey(i), "") ?: ""
-            )
-        }
-
-        // YouTube 1-10 (名稱 + 影片ID)
-        val youtubeSlots = (1..10).map { i ->
+        // YouTube 1-30 (名稱 + 影片ID)
+        val youtubeSlots = (1..30).map { i ->
             val name = prefs.getString("youtube_name_$i", "YouTube $i") ?: "YouTube $i"
             val videoId = prefs.getString("youtube_id_$i", getDefaultYouTubeId(i)) ?: getDefaultYouTubeId(i)
             Pair(name, videoId)
@@ -83,18 +73,11 @@ class MainActivity : AppCompatActivity() {
         binding.textLineMsg8.text = lineMsgs[7]
         binding.textLineMsg9.text = lineMsgs[8]
         binding.textLineMsg10.text = lineMsgs[9]
-
-        // 更新 UI - 地點
-        binding.textLocation1.text = locations[0].name
-        binding.textLocation2.text = locations[1].name
-        binding.textLocation3.text = locations[2].name
-        binding.textLocation4.text = locations[3].name
-        binding.textLocation5.text = locations[4].name
-        binding.textLocation6.text = locations[5].name
-        binding.textLocation7.text = locations[6].name
-        binding.textLocation8.text = locations[7].name
-        binding.textLocation9.text = locations[8].name
-        binding.textLocation10.text = locations[9].name
+        binding.textLineMsg11.text = lineMsgs[10]
+        binding.textLineMsg12.text = lineMsgs[11]
+        binding.textLineMsg13.text = lineMsgs[12]
+        binding.textLineMsg14.text = lineMsgs[13]
+        binding.textLineMsg15.text = lineMsgs[14]
 
         // 更新 UI - YouTube
         binding.textYoutube1.text = youtubeSlots[0].first
@@ -107,15 +90,35 @@ class MainActivity : AppCompatActivity() {
         binding.textYoutube8.text = youtubeSlots[7].first
         binding.textYoutube9.text = youtubeSlots[8].first
         binding.textYoutube10.text = youtubeSlots[9].first
+        binding.textYoutube11.text = youtubeSlots[10].first
+        binding.textYoutube12.text = youtubeSlots[11].first
+        binding.textYoutube13.text = youtubeSlots[12].first
+        binding.textYoutube14.text = youtubeSlots[13].first
+        binding.textYoutube15.text = youtubeSlots[14].first
+        binding.textYoutube16.text = youtubeSlots[15].first
+        binding.textYoutube17.text = youtubeSlots[16].first
+        binding.textYoutube18.text = youtubeSlots[17].first
+        binding.textYoutube19.text = youtubeSlots[18].first
+        binding.textYoutube20.text = youtubeSlots[19].first
+        binding.textYoutube21.text = youtubeSlots[20].first
+        binding.textYoutube22.text = youtubeSlots[21].first
+        binding.textYoutube23.text = youtubeSlots[22].first
+        binding.textYoutube24.text = youtubeSlots[23].first
+        binding.textYoutube25.text = youtubeSlots[24].first
+        binding.textYoutube26.text = youtubeSlots[25].first
+        binding.textYoutube27.text = youtubeSlots[26].first
+        binding.textYoutube28.text = youtubeSlots[27].first
+        binding.textYoutube29.text = youtubeSlots[28].first
+        binding.textYoutube30.text = youtubeSlots[29].first
 
         // 更新熱點文字
         updateHotspotText()
 
         // 設定點擊事件
-        setupClickListeners(lineMsgs, locations, youtubeSlots)
+        setupClickListeners(lineMsgs, youtubeSlots)
     }
 
-    private fun setupClickListeners(lineMsgs: List<String>, locations: List<Location>, youtubeSlots: List<Pair<String, String>>) {
+    private fun setupClickListeners(lineMsgs: List<String>, youtubeSlots: List<Pair<String, String>>) {
         // LINE 訊息按鈕 - 點擊發送，長按修改
         binding.cardLineMsg1.setOnClickListener { sendLineMsg(lineMsgs[0]) }
         binding.cardLineMsg1.setOnLongClickListener { showEditDialog(1, lineMsgs[0], "LINE訊息") { msg -> saveLineMsg(1, msg) }; true }
@@ -137,50 +140,28 @@ class MainActivity : AppCompatActivity() {
         binding.cardLineMsg9.setOnLongClickListener { showEditDialog(9, lineMsgs[8], "LINE訊息") { msg -> saveLineMsg(9, msg) }; true }
         binding.cardLineMsg10.setOnClickListener { sendLineMsg(lineMsgs[9]) }
         binding.cardLineMsg10.setOnLongClickListener { showEditDialog(10, lineMsgs[9], "LINE訊息") { msg -> saveLineMsg(10, msg) }; true }
-
-        // 地點按鈕 - 點擊開啟地圖，長按修改
-        binding.cardLocation1.setOnClickListener { openMaps(locations[0]) }
-        binding.cardLocation1.setOnLongClickListener { showLocationEditDialog(1, locations[0]) { n, lat, lng, addr -> saveLocation(1, n, lat, lng, addr) }; true }
-        binding.cardLocation2.setOnClickListener { openMaps(locations[1]) }
-        binding.cardLocation2.setOnLongClickListener { showLocationEditDialog(2, locations[1]) { n, lat, lng, addr -> saveLocation(2, n, lat, lng, addr) }; true }
-        binding.cardLocation3.setOnClickListener { openMaps(locations[2]) }
-        binding.cardLocation3.setOnLongClickListener { showLocationEditDialog(3, locations[2]) { n, lat, lng, addr -> saveLocation(3, n, lat, lng, addr) }; true }
-        binding.cardLocation4.setOnClickListener { openMaps(locations[3]) }
-        binding.cardLocation4.setOnLongClickListener { showLocationEditDialog(4, locations[3]) { n, lat, lng, addr -> saveLocation(4, n, lat, lng, addr) }; true }
-        binding.cardLocation5.setOnClickListener { openMaps(locations[4]) }
-        binding.cardLocation5.setOnLongClickListener { showLocationEditDialog(5, locations[4]) { n, lat, lng, addr -> saveLocation(5, n, lat, lng, addr) }; true }
-        binding.cardLocation6.setOnClickListener { openMaps(locations[5]) }
-        binding.cardLocation6.setOnLongClickListener { showLocationEditDialog(6, locations[5]) { n, lat, lng, addr -> saveLocation(6, n, lat, lng, addr) }; true }
-        binding.cardLocation7.setOnClickListener { openMaps(locations[6]) }
-        binding.cardLocation7.setOnLongClickListener { showLocationEditDialog(7, locations[6]) { n, lat, lng, addr -> saveLocation(7, n, lat, lng, addr) }; true }
-        binding.cardLocation8.setOnClickListener { openMaps(locations[7]) }
-        binding.cardLocation8.setOnLongClickListener { showLocationEditDialog(8, locations[7]) { n, lat, lng, addr -> saveLocation(8, n, lat, lng, addr) }; true }
-        binding.cardLocation9.setOnClickListener { openMaps(locations[8]) }
-        binding.cardLocation9.setOnLongClickListener { showLocationEditDialog(9, locations[8]) { n, lat, lng, addr -> saveLocation(9, n, lat, lng, addr) }; true }
-        binding.cardLocation10.setOnClickListener { openMaps(locations[9]) }
-        binding.cardLocation10.setOnLongClickListener { showLocationEditDialog(10, locations[9]) { n, lat, lng, addr -> saveLocation(10, n, lat, lng, addr) }; true }
+        binding.cardLineMsg11.setOnClickListener { sendLineMsg(lineMsgs[10]) }
+        binding.cardLineMsg11.setOnLongClickListener { showEditDialog(11, lineMsgs[10], "LINE訊息") { msg -> saveLineMsg(11, msg) }; true }
+        binding.cardLineMsg12.setOnClickListener { sendLineMsg(lineMsgs[11]) }
+        binding.cardLineMsg12.setOnLongClickListener { showEditDialog(12, lineMsgs[11], "LINE訊息") { msg -> saveLineMsg(12, msg) }; true }
+        binding.cardLineMsg13.setOnClickListener { sendLineMsg(lineMsgs[12]) }
+        binding.cardLineMsg13.setOnLongClickListener { showEditDialog(13, lineMsgs[12], "LINE訊息") { msg -> saveLineMsg(13, msg) }; true }
+        binding.cardLineMsg14.setOnClickListener { sendLineMsg(lineMsgs[13]) }
+        binding.cardLineMsg14.setOnLongClickListener { showEditDialog(14, lineMsgs[13], "LINE訊息") { msg -> saveLineMsg(14, msg) }; true }
+        binding.cardLineMsg15.setOnClickListener { sendLineMsg(lineMsgs[14]) }
+        binding.cardLineMsg15.setOnLongClickListener { showEditDialog(15, lineMsgs[14], "LINE訊息") { msg -> saveLineMsg(15, msg) }; true }
 
         // YouTube 按鈕 - 點擊開啟，長按修改
-        binding.cardYoutube1.setOnClickListener { openYouTube(youtubeSlots[0].second) }
-        binding.cardYoutube1.setOnLongClickListener { showYouTubeEditDialog(1, youtubeSlots[0].first, youtubeSlots[0].second) { name, id -> saveYouTube(1, name, id) }; true }
-        binding.cardYoutube2.setOnClickListener { openYouTube(youtubeSlots[1].second) }
-        binding.cardYoutube2.setOnLongClickListener { showYouTubeEditDialog(2, youtubeSlots[1].first, youtubeSlots[1].second) { name, id -> saveYouTube(2, name, id) }; true }
-        binding.cardYoutube3.setOnClickListener { openYouTube(youtubeSlots[2].second) }
-        binding.cardYoutube3.setOnLongClickListener { showYouTubeEditDialog(3, youtubeSlots[2].first, youtubeSlots[2].second) { name, id -> saveYouTube(3, name, id) }; true }
-        binding.cardYoutube4.setOnClickListener { openYouTube(youtubeSlots[3].second) }
-        binding.cardYoutube4.setOnLongClickListener { showYouTubeEditDialog(4, youtubeSlots[3].first, youtubeSlots[3].second) { name, id -> saveYouTube(4, name, id) }; true }
-        binding.cardYoutube5.setOnClickListener { openYouTube(youtubeSlots[4].second) }
-        binding.cardYoutube5.setOnLongClickListener { showYouTubeEditDialog(5, youtubeSlots[4].first, youtubeSlots[4].second) { name, id -> saveYouTube(5, name, id) }; true }
-        binding.cardYoutube6.setOnClickListener { openYouTube(youtubeSlots[5].second) }
-        binding.cardYoutube6.setOnLongClickListener { showYouTubeEditDialog(6, youtubeSlots[5].first, youtubeSlots[5].second) { name, id -> saveYouTube(6, name, id) }; true }
-        binding.cardYoutube7.setOnClickListener { openYouTube(youtubeSlots[6].second) }
-        binding.cardYoutube7.setOnLongClickListener { showYouTubeEditDialog(7, youtubeSlots[6].first, youtubeSlots[6].second) { name, id -> saveYouTube(7, name, id) }; true }
-        binding.cardYoutube8.setOnClickListener { openYouTube(youtubeSlots[7].second) }
-        binding.cardYoutube8.setOnLongClickListener { showYouTubeEditDialog(8, youtubeSlots[7].first, youtubeSlots[7].second) { name, id -> saveYouTube(8, name, id) }; true }
-        binding.cardYoutube9.setOnClickListener { openYouTube(youtubeSlots[8].second) }
-        binding.cardYoutube9.setOnLongClickListener { showYouTubeEditDialog(9, youtubeSlots[8].first, youtubeSlots[8].second) { name, id -> saveYouTube(9, name, id) }; true }
-        binding.cardYoutube10.setOnClickListener { openYouTube(youtubeSlots[9].second) }
-        binding.cardYoutube10.setOnLongClickListener { showYouTubeEditDialog(10, youtubeSlots[9].first, youtubeSlots[9].second) { name, id -> saveYouTube(10, name, id) }; true }
+        for (i in 1..30) {
+            val index = i - 1
+            val cardId = resources.getIdentifier("cardYoutube$i", "id", packageName)
+            val card = binding.root.findViewById<androidx.cardview.widget.CardView>(cardId)
+            card?.setOnClickListener { openYouTube(youtubeSlots[index].second) }
+            card?.setOnLongClickListener {
+                showYouTubeEditDialog(i, youtubeSlots[index].first, youtubeSlots[index].second) { name, id -> saveYouTube(i, name, id) }
+                true
+            }
+        }
 
         // 系統設定按鈕
         binding.cardDeveloper.setOnClickListener { openDeveloperSettings() }
