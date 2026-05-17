@@ -26,274 +26,14 @@
             android:textColor="#666666"
             android:layout_marginBottom="16dp" />
 
-        <!-- LINE 訊息 -->
+        <!-- 顏色 Widget -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="LINE 訊息"
+            android:text="顏色 Widget (1x1)"
             android:textSize="14sp"
             android:textStyle="bold"
-            android:textColor="?attr/colorPrimary"
-            android:layout_marginTop="8dp"
-            android:layout_marginBottom="4dp" />
-
-        <GridLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:columnCount="3"
-            android:rowCount="5">
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg1"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg1"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 1" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg2"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg2"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 2" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg3"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg3"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 3" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg4"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg4"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 4" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg5"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg5"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 5" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg6"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg6"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 6" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg7"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg7"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 7" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg8"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg8"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 8" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg9"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg9"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 9" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg10"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg10"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 10" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg11"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg11"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 11" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg12"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg12"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 12" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg13"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg13"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 13" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg14"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg14"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 14" />
-            </LinearLayout>
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_columnWeight="1"
-                android:orientation="vertical"
-                android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioMsg15"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content" />
-                <TextView
-                    android:id="@+id/textMsg15"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="LINE 訊息 15" />
-            </LinearLayout>
-        </GridLayout>
-
-
-
-        <!-- 系統設定 -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="系統設定"
-            android:textSize="14sp"
-            android:textStyle="bold"
-            android:textColor="#FF9800"
+            android:textColor="#888888"
             android:layout_marginTop="16dp"
             android:layout_marginBottom="4dp" />
 
@@ -304,64 +44,46 @@
 
             <TableRow android:padding="4dp">
                 <RadioButton
-                    android:id="@+id/radioDeveloper"
+                    android:id="@+id/radioColorWhite"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingEnd="8dp" />
                 <TextView
+                    android:id="@+id/textColorWhite"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="開發人員選項" />
+                    android:text="白色 Widget" />
             </TableRow>
 
             <TableRow android:padding="4dp">
                 <RadioButton
-                    android:id="@+id/radioNavigation"
+                    android:id="@+id/radioColorBlue"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingEnd="8dp" />
                 <TextView
+                    android:id="@+id/textColorBlue"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="導航方式" />
+                    android:text="藍色 Widget" />
             </TableRow>
 
             <TableRow android:padding="4dp">
                 <RadioButton
-                    android:id="@+id/radioAccessibility"
+                    android:id="@+id/radioColorRed"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingEnd="8dp" />
                 <TextView
+                    android:id="@+id/textColorRed"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="無障礙設定" />
-            </TableRow>
-
-            <TableRow android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioBacktap"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="背部輕敲" />
-            </TableRow>
-
-            <TableRow android:padding="4dp">
-                <RadioButton
-                    android:id="@+id/radioHotspot"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingEnd="8dp" />
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="熱點開關" />
+                    android:text="紅色 Widget" />
             </TableRow>
         </TableLayout>
+
+        
+
 
         <!-- YouTube -->
         <TextView
@@ -770,14 +492,278 @@
             </TableRow>
         </TableLayout>
 
-        <!-- 顏色 Widget -->
+        
+
+<!-- LINE 訊息 -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="顏色 Widget (1x1)"
+            android:text="LINE 訊息"
             android:textSize="14sp"
             android:textStyle="bold"
-            android:textColor="#888888"
+            android:textColor="?attr/colorPrimary"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:rowCount="5">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 1" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 2" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 3" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 4" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 5" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 6" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 7" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 8" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 9" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 10" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg11"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg11"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 11" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg12"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg12"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 12" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg13"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg13"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 13" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg14"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg14"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 14" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioMsg15"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textMsg15"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LINE 訊息 15" />
+            </LinearLayout>
+        </GridLayout>
+
+
+
+        
+
+<!-- 系統設定 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="系統設定"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FF9800"
             android:layout_marginTop="16dp"
             android:layout_marginBottom="4dp" />
 
@@ -788,45 +774,65 @@
 
             <TableRow android:padding="4dp">
                 <RadioButton
-                    android:id="@+id/radioColorWhite"
+                    android:id="@+id/radioDeveloper"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingEnd="8dp" />
                 <TextView
-                    android:id="@+id/textColorWhite"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="白色 Widget" />
+                    android:text="開發人員選項" />
             </TableRow>
 
             <TableRow android:padding="4dp">
                 <RadioButton
-                    android:id="@+id/radioColorBlue"
+                    android:id="@+id/radioNavigation"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingEnd="8dp" />
                 <TextView
-                    android:id="@+id/textColorBlue"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="藍色 Widget" />
+                    android:text="導航方式" />
             </TableRow>
 
             <TableRow android:padding="4dp">
                 <RadioButton
-                    android:id="@+id/radioColorRed"
+                    android:id="@+id/radioAccessibility"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:paddingEnd="8dp" />
                 <TextView
-                    android:id="@+id/textColorRed"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="紅色 Widget" />
+                    android:text="無障礙設定" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioBacktap"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="背部輕敲" />
+            </TableRow>
+
+            <TableRow android:padding="4dp">
+                <RadioButton
+                    android:id="@+id/radioHotspot"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingEnd="8dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="熱點開關" />
             </TableRow>
         </TableLayout>
-
-        <com.google.android.material.button.MaterialButton
+<com.google.android.material.button.MaterialButton
             android:id="@+id/btnConfirm"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
