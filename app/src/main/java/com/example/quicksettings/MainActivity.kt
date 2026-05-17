@@ -386,10 +386,6 @@ class MainActivity : AppCompatActivity() {
                     loadAndBindData()
                 }
             }
-            .setNeutralButton("分享到桌面") { _, _ ->
-                // 開啟 Widget 設定讓用戶選擇
-                openWidgetPicker(type)
-            }
             .setNegativeButton("取消", null)
             .create()
 
@@ -488,31 +484,6 @@ class MainActivity : AppCompatActivity() {
 
                 onSave(name, lat, lng, addr)
                 loadAndBindData()
-            }
-            .setNeutralButton("分享到桌面") { _, _ ->
-                val name = nameInput.text.toString().trim()
-                val coords = coordsInput.text.toString().trim()
-                val addr = addrInput.text.toString().trim()
-
-                var lat = ""
-                var lng = ""
-
-                if (coords.isNotBlank()) {
-                    val parts = coords.split(",").map { it.trim() }
-                    if (parts.size >= 2) {
-                        lat = parts[0]
-                        lng = parts[1]
-                    }
-                }
-
-                // 先儲存
-                if (name.isNotBlank()) {
-                    onSave(name, lat, lng, addr)
-                    loadAndBindData()
-                }
-
-                // 開啟 Widget 挑選器
-                openWidgetPicker("LOC_$index")
             }
             .setNegativeButton("取消", null)
             .show()

@@ -1095,15 +1095,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_line"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textLineMsg1"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1135,15 +1127,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_line"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textLineMsg2"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1175,15 +1159,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_line"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textLineMsg3"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1215,15 +1191,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_line"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textLineMsg4"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1255,15 +1223,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_line"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textLineMsg5"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1296,15 +1256,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_line"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textLineMsg6"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1336,15 +1288,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_line"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textLineMsg7"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1376,15 +1320,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_line"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textLineMsg8"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1416,15 +1352,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_line"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textLineMsg9"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1456,15 +1384,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_line"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textLineMsg10"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1664,15 +1584,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_developer"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
@@ -1704,15 +1616,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_navigation"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
@@ -1744,15 +1648,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_accessibility"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
@@ -1784,15 +1680,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_backtap"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
@@ -1824,15 +1712,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_hotspot"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textHotspot"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1865,15 +1745,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_language"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textLanguage"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -1906,15 +1778,7 @@
                     android:layout_height="match_parent"
                     android:orientation="vertical"
                     android:gravity="center"
-                    android:padding="4dp">
-
-                    <ImageView
-                        android:layout_width="28dp"
-                        android:layout_height="28dp"
-                        android:src="@drawable/ic_keyboard"
-                        android:contentDescription="@string/tile_icon" />
-
-                    <TextView
+                    android:padding="4dp"><TextView
                         android:id="@+id/textInputMethod"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
