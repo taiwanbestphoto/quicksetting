@@ -29,6 +29,10 @@ class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
     private lateinit var prefs: SharedPreferences
 
+    private var editMode = false
+    private var firstSelectedCard: String? = null
+    private var selectedCards = mutableSetOf<String>()
+
     data class Location(val name: String, val lat: Double, val lng: Double, val address: String = "")
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -41,7 +45,14 @@ class MainActivity : AppCompatActivity() {
         DebugLog.i("MainActivity", "App started")
 
         setupVersionInfo()
+        setupEditModeButton()
         loadAndBindData()
+    }
+
+    private fun setupEditModeButton() {
+        binding.btnEditMode.setOnClickListener {
+            toggleEditMode()
+        }
     }
 
     override fun onResume() {
@@ -119,44 +130,47 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun setupClickListeners(lineMsgs: List<String>, youtubeSlots: List<Pair<String, String>>) {
-        // LINE 訊息按鈕 - 點擊發送，長按修改
-        binding.cardLineMsg1.setOnClickListener { sendLineMsg(lineMsgs[0]) }
+        // LINE 訊息按鈕 - 編輯模式選取，否則發送，長按修改
+        binding.cardLineMsg1.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_1", "cardLineMsg", 1) else sendLineMsg(lineMsgs[0]) }
         binding.cardLineMsg1.setOnLongClickListener { showEditDialog(1, lineMsgs[0], "LINE訊息") { msg -> saveLineMsg(1, msg) }; true }
-        binding.cardLineMsg2.setOnClickListener { sendLineMsg(lineMsgs[1]) }
+        binding.cardLineMsg2.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_2", "cardLineMsg", 2) else sendLineMsg(lineMsgs[1]) }
         binding.cardLineMsg2.setOnLongClickListener { showEditDialog(2, lineMsgs[1], "LINE訊息") { msg -> saveLineMsg(2, msg) }; true }
-        binding.cardLineMsg3.setOnClickListener { sendLineMsg(lineMsgs[2]) }
+        binding.cardLineMsg3.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_3", "cardLineMsg", 3) else sendLineMsg(lineMsgs[2]) }
         binding.cardLineMsg3.setOnLongClickListener { showEditDialog(3, lineMsgs[2], "LINE訊息") { msg -> saveLineMsg(3, msg) }; true }
-        binding.cardLineMsg4.setOnClickListener { sendLineMsg(lineMsgs[3]) }
+        binding.cardLineMsg4.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_4", "cardLineMsg", 4) else sendLineMsg(lineMsgs[3]) }
         binding.cardLineMsg4.setOnLongClickListener { showEditDialog(4, lineMsgs[3], "LINE訊息") { msg -> saveLineMsg(4, msg) }; true }
-        binding.cardLineMsg5.setOnClickListener { sendLineMsg(lineMsgs[4]) }
+        binding.cardLineMsg5.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_5", "cardLineMsg", 5) else sendLineMsg(lineMsgs[4]) }
         binding.cardLineMsg5.setOnLongClickListener { showEditDialog(5, lineMsgs[4], "LINE訊息") { msg -> saveLineMsg(5, msg) }; true }
-        binding.cardLineMsg6.setOnClickListener { sendLineMsg(lineMsgs[5]) }
+        binding.cardLineMsg6.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_6", "cardLineMsg", 6) else sendLineMsg(lineMsgs[5]) }
         binding.cardLineMsg6.setOnLongClickListener { showEditDialog(6, lineMsgs[5], "LINE訊息") { msg -> saveLineMsg(6, msg) }; true }
-        binding.cardLineMsg7.setOnClickListener { sendLineMsg(lineMsgs[6]) }
+        binding.cardLineMsg7.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_7", "cardLineMsg", 7) else sendLineMsg(lineMsgs[6]) }
         binding.cardLineMsg7.setOnLongClickListener { showEditDialog(7, lineMsgs[6], "LINE訊息") { msg -> saveLineMsg(7, msg) }; true }
-        binding.cardLineMsg8.setOnClickListener { sendLineMsg(lineMsgs[7]) }
+        binding.cardLineMsg8.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_8", "cardLineMsg", 8) else sendLineMsg(lineMsgs[7]) }
         binding.cardLineMsg8.setOnLongClickListener { showEditDialog(8, lineMsgs[7], "LINE訊息") { msg -> saveLineMsg(8, msg) }; true }
-        binding.cardLineMsg9.setOnClickListener { sendLineMsg(lineMsgs[8]) }
+        binding.cardLineMsg9.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_9", "cardLineMsg", 9) else sendLineMsg(lineMsgs[8]) }
         binding.cardLineMsg9.setOnLongClickListener { showEditDialog(9, lineMsgs[8], "LINE訊息") { msg -> saveLineMsg(9, msg) }; true }
-        binding.cardLineMsg10.setOnClickListener { sendLineMsg(lineMsgs[9]) }
+        binding.cardLineMsg10.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_10", "cardLineMsg", 10) else sendLineMsg(lineMsgs[9]) }
         binding.cardLineMsg10.setOnLongClickListener { showEditDialog(10, lineMsgs[9], "LINE訊息") { msg -> saveLineMsg(10, msg) }; true }
-        binding.cardLineMsg11.setOnClickListener { sendLineMsg(lineMsgs[10]) }
+        binding.cardLineMsg11.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_11", "cardLineMsg", 11) else sendLineMsg(lineMsgs[10]) }
         binding.cardLineMsg11.setOnLongClickListener { showEditDialog(11, lineMsgs[10], "LINE訊息") { msg -> saveLineMsg(11, msg) }; true }
-        binding.cardLineMsg12.setOnClickListener { sendLineMsg(lineMsgs[11]) }
+        binding.cardLineMsg12.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_12", "cardLineMsg", 12) else sendLineMsg(lineMsgs[11]) }
         binding.cardLineMsg12.setOnLongClickListener { showEditDialog(12, lineMsgs[11], "LINE訊息") { msg -> saveLineMsg(12, msg) }; true }
-        binding.cardLineMsg13.setOnClickListener { sendLineMsg(lineMsgs[12]) }
+        binding.cardLineMsg13.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_13", "cardLineMsg", 13) else sendLineMsg(lineMsgs[12]) }
         binding.cardLineMsg13.setOnLongClickListener { showEditDialog(13, lineMsgs[12], "LINE訊息") { msg -> saveLineMsg(13, msg) }; true }
-        binding.cardLineMsg14.setOnClickListener { sendLineMsg(lineMsgs[13]) }
+        binding.cardLineMsg14.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_14", "cardLineMsg", 14) else sendLineMsg(lineMsgs[13]) }
         binding.cardLineMsg14.setOnLongClickListener { showEditDialog(14, lineMsgs[13], "LINE訊息") { msg -> saveLineMsg(14, msg) }; true }
-        binding.cardLineMsg15.setOnClickListener { sendLineMsg(lineMsgs[14]) }
+        binding.cardLineMsg15.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_15", "cardLineMsg", 15) else sendLineMsg(lineMsgs[14]) }
         binding.cardLineMsg15.setOnLongClickListener { showEditDialog(15, lineMsgs[14], "LINE訊息") { msg -> saveLineMsg(15, msg) }; true }
 
-        // YouTube 按鈕 - 點擊開啟，長按修改
+        // YouTube 按鈕 - 編輯模式選取，否則開啟，長按修改
         for (i in 1..30) {
             val index = i - 1
             val cardId = resources.getIdentifier("cardYoutube$i", "id", packageName)
             val card = binding.root.findViewById<androidx.cardview.widget.CardView>(cardId)
-            card?.setOnClickListener { openYouTube(youtubeSlots[index].second) }
+            card?.setOnClickListener {
+                if (editMode) handleCardClick("cardYoutube_$i", "cardYoutube", i)
+                else openYouTube(youtubeSlots[index].second)
+            }
             card?.setOnLongClickListener {
                 showYouTubeEditDialog(i, youtubeSlots[index].first, youtubeSlots[index].second) { name, id -> saveYouTube(i, name, id) }
                 true
@@ -176,6 +190,82 @@ class MainActivity : AppCompatActivity() {
 
     private fun openSettings() {
         startActivity(Intent(this, SettingsActivity::class.java))
+    }
+
+    private fun toggleEditMode() {
+        editMode = !editMode
+        selectedCards.clear()
+        firstSelectedCard = null
+        binding.btnEditMode.text = if (editMode) "完成" else "編輯"
+        updateCardSelectionUI()
+    }
+
+    private fun updateCardSelectionUI() {
+        // Reset all cards to normal state
+        for (i in 1..15) {
+            val cardId = resources.getIdentifier("cardLineMsg$i", "id", packageName)
+            binding.root.findViewById<com.google.android.material.card.MaterialCardView>(cardId)?.strokeWidth = 0
+        }
+        for (i in 1..30) {
+            val cardId = resources.getIdentifier("cardYoutube$i", "id", packageName)
+            binding.root.findViewById<com.google.android.material.card.MaterialCardView>(cardId)?.strokeWidth = 0
+        }
+        // Highlight selected cards
+        for (cardId in selectedCards) {
+            binding.root.findViewById<com.google.android.material.card.MaterialCardView>(resources.getIdentifier(cardId, "id", packageName))?.strokeWidth = 4
+        }
+    }
+
+    private fun handleCardClick(cardId: String, type: String, index: Int) {
+        if (!editMode) return
+
+        if (firstSelectedCard == null) {
+            // First selection
+            firstSelectedCard = cardId
+            selectedCards.add(cardId)
+            updateCardSelectionUI()
+        } else if (firstSelectedCard == cardId) {
+            // Clicking same card - deselect
+            firstSelectedCard = null
+            selectedCards.remove(cardId)
+            updateCardSelectionUI()
+        } else {
+            // Second selection - swap
+            val firstType = firstSelectedCard!!.substringBeforeLast("_")
+            val firstIndex = firstSelectedCard!!.substringAfterLast("_").toIntOrNull() ?: 0
+            swapCards(firstType, firstIndex, type, index)
+            firstSelectedCard = null
+            selectedCards.clear()
+            editMode = false
+            binding.btnEditMode.text = "編輯"
+            updateCardSelectionUI()
+        }
+    }
+
+    private fun swapCards(type1: String, index1: Int, type2: String, index2: Int) {
+        when {
+            type1 == "cardLineMsg" && type2 == "cardLineMsg" -> {
+                val msg1 = prefs.getString(SettingsActivity.getLineMsgKey(index1), "") ?: ""
+                val msg2 = prefs.getString(SettingsActivity.getLineMsgKey(index2), "") ?: ""
+                prefs.edit()
+                    .putString(SettingsActivity.getLineMsgKey(index1), msg2)
+                    .putString(SettingsActivity.getLineMsgKey(index2), msg1)
+                    .apply()
+            }
+            type1 == "cardYoutube" && type2 == "cardYoutube" -> {
+                val name1 = prefs.getString("youtube_name_$index1", "") ?: ""
+                val id1 = prefs.getString("youtube_id_$index1", "") ?: ""
+                val name2 = prefs.getString("youtube_name_$index2", "") ?: ""
+                val id2 = prefs.getString("youtube_id_$index2", "") ?: ""
+                prefs.edit()
+                    .putString("youtube_name_$index1", name2)
+                    .putString("youtube_id_$index1", id2)
+                    .putString("youtube_name_$index2", name1)
+                    .putString("youtube_id_$index2", id1)
+                    .apply()
+            }
+        }
+        loadAndBindData()
     }
 
     private fun openDeveloperSettings() {

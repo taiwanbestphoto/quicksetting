@@ -6,7 +6,7 @@
     android:orientation="vertical"
     android:gravity="center"
     android:padding="8dp"
-    android:background="#FFFFFF">
+    android:background="@drawable/widget_bg_white">
 
     <TextView
         android:id="@+id/widget_name"
