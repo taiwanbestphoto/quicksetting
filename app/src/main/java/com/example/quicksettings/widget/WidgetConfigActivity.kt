@@ -48,7 +48,7 @@ class WidgetConfigActivity : Activity() {
             val id = prefs.getString("youtube_id_$i", "") ?: ""
             val textViewId = resources.getIdentifier("textYoutube$i", "id", packageName)
             if (textViewId != 0) {
-                findViewById<TextView>(textViewId).text = "$name: $id"
+                findViewById<TextView>(textViewId).text = name
             }
         }
 
