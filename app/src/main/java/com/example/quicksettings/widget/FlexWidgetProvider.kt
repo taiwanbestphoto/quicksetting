@@ -51,11 +51,28 @@ class FlexWidgetProvider : AppWidgetProvider() {
         const val TYPE_YOUTUBE_8 = "youtube_8"
         const val TYPE_YOUTUBE_9 = "youtube_9"
         const val TYPE_YOUTUBE_10 = "youtube_10"
+        const val TYPE_YOUTUBE_11 = "youtube_11"
+        const val TYPE_YOUTUBE_12 = "youtube_12"
+        const val TYPE_YOUTUBE_13 = "youtube_13"
+        const val TYPE_YOUTUBE_14 = "youtube_14"
+        const val TYPE_YOUTUBE_15 = "youtube_15"
+        const val TYPE_YOUTUBE_16 = "youtube_16"
+        const val TYPE_YOUTUBE_17 = "youtube_17"
+        const val TYPE_YOUTUBE_18 = "youtube_18"
+        const val TYPE_YOUTUBE_19 = "youtube_19"
+        const val TYPE_YOUTUBE_20 = "youtube_20"
+        const val TYPE_YOUTUBE_21 = "youtube_21"
+        const val TYPE_YOUTUBE_22 = "youtube_22"
+        const val TYPE_YOUTUBE_23 = "youtube_23"
+        const val TYPE_YOUTUBE_24 = "youtube_24"
+        const val TYPE_YOUTUBE_25 = "youtube_25"
+        const val TYPE_YOUTUBE_26 = "youtube_26"
+        const val TYPE_YOUTUBE_27 = "youtube_27"
+        const val TYPE_YOUTUBE_28 = "youtube_28"
+        const val TYPE_YOUTUBE_29 = "youtube_29"
+        const val TYPE_YOUTUBE_30 = "youtube_30"
 
-        const val TYPE_COLOR_WHITE = "color_white"
-        const val TYPE_COLOR_BLUE = "color_blue"
-        const val TYPE_COLOR_RED = "color_red"
-
+        
         const val TYPE_LOC_1 = "loc_1"
         const val TYPE_LOC_2 = "loc_2"
         const val TYPE_LOC_3 = "loc_3"
@@ -69,9 +86,6 @@ class FlexWidgetProvider : AppWidgetProvider() {
             Log.d(TAG, "updateWidget id=$appWidgetId type=$type")
 
             val layoutRes = when (type) {
-                TYPE_COLOR_WHITE -> R.layout.widget_button_white
-                TYPE_COLOR_BLUE -> R.layout.widget_button_blue
-                TYPE_COLOR_RED -> R.layout.widget_button_red
                 TYPE_LOC_1, TYPE_LOC_2, TYPE_LOC_3, TYPE_LOC_4, TYPE_LOC_5, TYPE_LOC_6 -> R.layout.widget_button_loc
                 else -> R.layout.widget_button
             }
@@ -108,15 +122,32 @@ class FlexWidgetProvider : AppWidgetProvider() {
                 TYPE_YOUTUBE_8 -> getYouTubeName(context, 8)
                 TYPE_YOUTUBE_9 -> getYouTubeName(context, 9)
                 TYPE_YOUTUBE_10 -> getYouTubeName(context, 10)
+                TYPE_YOUTUBE_11 -> getYouTubeName(context, 11)
+                TYPE_YOUTUBE_12 -> getYouTubeName(context, 12)
+                TYPE_YOUTUBE_13 -> getYouTubeName(context, 13)
+                TYPE_YOUTUBE_14 -> getYouTubeName(context, 14)
+                TYPE_YOUTUBE_15 -> getYouTubeName(context, 15)
+                TYPE_YOUTUBE_16 -> getYouTubeName(context, 16)
+                TYPE_YOUTUBE_17 -> getYouTubeName(context, 17)
+                TYPE_YOUTUBE_18 -> getYouTubeName(context, 18)
+                TYPE_YOUTUBE_19 -> getYouTubeName(context, 19)
+                TYPE_YOUTUBE_20 -> getYouTubeName(context, 20)
+                TYPE_YOUTUBE_21 -> getYouTubeName(context, 21)
+                TYPE_YOUTUBE_22 -> getYouTubeName(context, 22)
+                TYPE_YOUTUBE_23 -> getYouTubeName(context, 23)
+                TYPE_YOUTUBE_24 -> getYouTubeName(context, 24)
+                TYPE_YOUTUBE_25 -> getYouTubeName(context, 25)
+                TYPE_YOUTUBE_26 -> getYouTubeName(context, 26)
+                TYPE_YOUTUBE_27 -> getYouTubeName(context, 27)
+                TYPE_YOUTUBE_28 -> getYouTubeName(context, 28)
+                TYPE_YOUTUBE_29 -> getYouTubeName(context, 29)
+                TYPE_YOUTUBE_30 -> getYouTubeName(context, 30)
                 TYPE_LOC_1 -> getLocName(context, 1)
                 TYPE_LOC_2 -> getLocName(context, 2)
                 TYPE_LOC_3 -> getLocName(context, 3)
                 TYPE_LOC_4 -> getLocName(context, 4)
                 TYPE_LOC_5 -> getLocName(context, 5)
                 TYPE_LOC_6 -> getLocName(context, 6)
-                TYPE_COLOR_WHITE -> "白色"
-                TYPE_COLOR_BLUE -> "藍色"
-                TYPE_COLOR_RED -> "紅色"
                 else -> "快捷設定"
             }
             views.setTextViewText(R.id.widget_name, name)
@@ -165,13 +196,32 @@ class FlexWidgetProvider : AppWidgetProvider() {
                 TYPE_YOUTUBE_8 -> createYouTubeIntent(getYouTubeId(context, 8))
                 TYPE_YOUTUBE_9 -> createYouTubeIntent(getYouTubeId(context, 9))
                 TYPE_YOUTUBE_10 -> createYouTubeIntent(getYouTubeId(context, 10))
+                TYPE_YOUTUBE_11 -> createYouTubeIntent(getYouTubeId(context, 11))
+                TYPE_YOUTUBE_12 -> createYouTubeIntent(getYouTubeId(context, 12))
+                TYPE_YOUTUBE_13 -> createYouTubeIntent(getYouTubeId(context, 13))
+                TYPE_YOUTUBE_14 -> createYouTubeIntent(getYouTubeId(context, 14))
+                TYPE_YOUTUBE_15 -> createYouTubeIntent(getYouTubeId(context, 15))
+                TYPE_YOUTUBE_16 -> createYouTubeIntent(getYouTubeId(context, 16))
+                TYPE_YOUTUBE_17 -> createYouTubeIntent(getYouTubeId(context, 17))
+                TYPE_YOUTUBE_18 -> createYouTubeIntent(getYouTubeId(context, 18))
+                TYPE_YOUTUBE_19 -> createYouTubeIntent(getYouTubeId(context, 19))
+                TYPE_YOUTUBE_20 -> createYouTubeIntent(getYouTubeId(context, 20))
+                TYPE_YOUTUBE_21 -> createYouTubeIntent(getYouTubeId(context, 21))
+                TYPE_YOUTUBE_22 -> createYouTubeIntent(getYouTubeId(context, 22))
+                TYPE_YOUTUBE_23 -> createYouTubeIntent(getYouTubeId(context, 23))
+                TYPE_YOUTUBE_24 -> createYouTubeIntent(getYouTubeId(context, 24))
+                TYPE_YOUTUBE_25 -> createYouTubeIntent(getYouTubeId(context, 25))
+                TYPE_YOUTUBE_26 -> createYouTubeIntent(getYouTubeId(context, 26))
+                TYPE_YOUTUBE_27 -> createYouTubeIntent(getYouTubeId(context, 27))
+                TYPE_YOUTUBE_28 -> createYouTubeIntent(getYouTubeId(context, 28))
+                TYPE_YOUTUBE_29 -> createYouTubeIntent(getYouTubeId(context, 29))
+                TYPE_YOUTUBE_30 -> createYouTubeIntent(getYouTubeId(context, 30))
                 TYPE_LOC_1 -> createLocIntent(getLocLat(context, 1), getLocLng(context, 1))
                 TYPE_LOC_2 -> createLocIntent(getLocLat(context, 2), getLocLng(context, 2))
                 TYPE_LOC_3 -> createLocIntent(getLocLat(context, 3), getLocLng(context, 3))
                 TYPE_LOC_4 -> createLocIntent(getLocLat(context, 4), getLocLng(context, 4))
                 TYPE_LOC_5 -> createLocIntent(getLocLat(context, 5), getLocLng(context, 5))
                 TYPE_LOC_6 -> createLocIntent(getLocLat(context, 6), getLocLng(context, 6))
-                TYPE_COLOR_WHITE, TYPE_COLOR_BLUE, TYPE_COLOR_RED -> Intent(context, SettingsActivity::class.java)
                 else -> Intent(context, SettingsActivity::class.java)
             }.apply {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)

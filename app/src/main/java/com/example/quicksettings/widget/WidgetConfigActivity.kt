@@ -53,10 +53,7 @@ class WidgetConfigActivity : Activity() {
 
         // 地點 1-6 (removed from widget_config.xml, kept for LocationWidgetConfigActivity)
 
-        findViewById<com.google.android.material.button.MaterialButton>(R.id.btnConfirmColor).setOnClickListener {
-            confirmSelection()
-        }
-        findViewById<com.google.android.material.button.MaterialButton>(R.id.btnConfirmRichlink).setOnClickListener {
+                findViewById<com.google.android.material.button.MaterialButton>(R.id.btnConfirmRichlink).setOnClickListener {
             confirmSelection()
         }
         findViewById<com.google.android.material.button.MaterialButton>(R.id.btnConfirmLine).setOnClickListener {
@@ -99,9 +96,26 @@ class WidgetConfigActivity : Activity() {
             findViewById<RadioButton>(R.id.radioYoutube8).isChecked -> R.id.radioYoutube8
             findViewById<RadioButton>(R.id.radioYoutube9).isChecked -> R.id.radioYoutube9
             findViewById<RadioButton>(R.id.radioYoutube10).isChecked -> R.id.radioYoutube10
-            findViewById<RadioButton>(R.id.radioColorWhite).isChecked -> R.id.radioColorWhite
-            findViewById<RadioButton>(R.id.radioColorBlue).isChecked -> R.id.radioColorBlue
-            findViewById<RadioButton>(R.id.radioColorRed).isChecked -> R.id.radioColorRed
+            findViewById<RadioButton>(R.id.radioYoutube11).isChecked -> R.id.radioYoutube11
+            findViewById<RadioButton>(R.id.radioYoutube12).isChecked -> R.id.radioYoutube12
+            findViewById<RadioButton>(R.id.radioYoutube13).isChecked -> R.id.radioYoutube13
+            findViewById<RadioButton>(R.id.radioYoutube14).isChecked -> R.id.radioYoutube14
+            findViewById<RadioButton>(R.id.radioYoutube15).isChecked -> R.id.radioYoutube15
+            findViewById<RadioButton>(R.id.radioYoutube16).isChecked -> R.id.radioYoutube16
+            findViewById<RadioButton>(R.id.radioYoutube17).isChecked -> R.id.radioYoutube17
+            findViewById<RadioButton>(R.id.radioYoutube18).isChecked -> R.id.radioYoutube18
+            findViewById<RadioButton>(R.id.radioYoutube19).isChecked -> R.id.radioYoutube19
+            findViewById<RadioButton>(R.id.radioYoutube20).isChecked -> R.id.radioYoutube20
+            findViewById<RadioButton>(R.id.radioYoutube21).isChecked -> R.id.radioYoutube21
+            findViewById<RadioButton>(R.id.radioYoutube22).isChecked -> R.id.radioYoutube22
+            findViewById<RadioButton>(R.id.radioYoutube23).isChecked -> R.id.radioYoutube23
+            findViewById<RadioButton>(R.id.radioYoutube24).isChecked -> R.id.radioYoutube24
+            findViewById<RadioButton>(R.id.radioYoutube25).isChecked -> R.id.radioYoutube25
+            findViewById<RadioButton>(R.id.radioYoutube26).isChecked -> R.id.radioYoutube26
+            findViewById<RadioButton>(R.id.radioYoutube27).isChecked -> R.id.radioYoutube27
+            findViewById<RadioButton>(R.id.radioYoutube28).isChecked -> R.id.radioYoutube28
+            findViewById<RadioButton>(R.id.radioYoutube29).isChecked -> R.id.radioYoutube29
+            findViewById<RadioButton>(R.id.radioYoutube30).isChecked -> R.id.radioYoutube30
             else -> -1
         }
 
@@ -141,9 +155,26 @@ class WidgetConfigActivity : Activity() {
             R.id.radioYoutube8 -> FlexWidgetProvider.TYPE_YOUTUBE_8
             R.id.radioYoutube9 -> FlexWidgetProvider.TYPE_YOUTUBE_9
             R.id.radioYoutube10 -> FlexWidgetProvider.TYPE_YOUTUBE_10
-            R.id.radioColorWhite -> FlexWidgetProvider.TYPE_COLOR_WHITE
-            R.id.radioColorBlue -> FlexWidgetProvider.TYPE_COLOR_BLUE
-            R.id.radioColorRed -> FlexWidgetProvider.TYPE_COLOR_RED
+            R.id.radioYoutube11 -> FlexWidgetProvider.TYPE_YOUTUBE_11
+            R.id.radioYoutube12 -> FlexWidgetProvider.TYPE_YOUTUBE_12
+            R.id.radioYoutube13 -> FlexWidgetProvider.TYPE_YOUTUBE_13
+            R.id.radioYoutube14 -> FlexWidgetProvider.TYPE_YOUTUBE_14
+            R.id.radioYoutube15 -> FlexWidgetProvider.TYPE_YOUTUBE_15
+            R.id.radioYoutube16 -> FlexWidgetProvider.TYPE_YOUTUBE_16
+            R.id.radioYoutube17 -> FlexWidgetProvider.TYPE_YOUTUBE_17
+            R.id.radioYoutube18 -> FlexWidgetProvider.TYPE_YOUTUBE_18
+            R.id.radioYoutube19 -> FlexWidgetProvider.TYPE_YOUTUBE_19
+            R.id.radioYoutube20 -> FlexWidgetProvider.TYPE_YOUTUBE_20
+            R.id.radioYoutube21 -> FlexWidgetProvider.TYPE_YOUTUBE_21
+            R.id.radioYoutube22 -> FlexWidgetProvider.TYPE_YOUTUBE_22
+            R.id.radioYoutube23 -> FlexWidgetProvider.TYPE_YOUTUBE_23
+            R.id.radioYoutube24 -> FlexWidgetProvider.TYPE_YOUTUBE_24
+            R.id.radioYoutube25 -> FlexWidgetProvider.TYPE_YOUTUBE_25
+            R.id.radioYoutube26 -> FlexWidgetProvider.TYPE_YOUTUBE_26
+            R.id.radioYoutube27 -> FlexWidgetProvider.TYPE_YOUTUBE_27
+            R.id.radioYoutube28 -> FlexWidgetProvider.TYPE_YOUTUBE_28
+            R.id.radioYoutube29 -> FlexWidgetProvider.TYPE_YOUTUBE_29
+            R.id.radioYoutube30 -> FlexWidgetProvider.TYPE_YOUTUBE_30
             else -> FlexWidgetProvider.TYPE_DEVELOPER
         }
 

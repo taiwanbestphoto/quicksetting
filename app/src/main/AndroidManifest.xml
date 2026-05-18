@@ -51,28 +51,7 @@
             </intent-filter>
         </activity>
 
-        <!-- 地點 Widget (2x3) -->
-        <receiver
-            android:name=".widget.LocationWidgetProvider"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-            </intent-filter>
-            <meta-data
-                android:name="android.appwidget.provider"
-                android:resource="@xml/widget_location_2x3" />
-        </receiver>
-
-        <!-- 地點 Widget 設定 Activity -->
-        <activity
-            android:name=".widget.LocationWidgetConfigActivity"
-            android:exported="true"
-            android:theme="@style/Theme.QuickSettingsTile">
-            <intent-filter>
-                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
-            </intent-filter>
-        </activity>
-
+        
         <!-- FileProvider for sharing screenshots -->
         <provider
             android:name="androidx.core.content.FileProvider"
