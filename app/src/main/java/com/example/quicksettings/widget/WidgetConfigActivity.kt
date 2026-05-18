@@ -45,14 +45,24 @@ class WidgetConfigActivity : Activity() {
         // richlink 1-30
         for (i in 1..30) {
             val name = prefs.getString("youtube_name_$i", "richlink $i") ?: "richlink $i"
-            val id = prefs.getString("youtube_id_$i", "") ?: ""
             val textViewId = resources.getIdentifier("textYoutube$i", "id", packageName)
             if (textViewId != 0) {
                 findViewById<TextView>(textViewId).text = name
             }
         }
 
-        findViewById<com.google.android.material.button.MaterialButton>(R.id.btnConfirm).setOnClickListener {
+        // 地點 1-6 (removed from widget_config.xml, kept for LocationWidgetConfigActivity)
+
+        findViewById<com.google.android.material.button.MaterialButton>(R.id.btnConfirmColor).setOnClickListener {
+            confirmSelection()
+        }
+        findViewById<com.google.android.material.button.MaterialButton>(R.id.btnConfirmRichlink).setOnClickListener {
+            confirmSelection()
+        }
+        findViewById<com.google.android.material.button.MaterialButton>(R.id.btnConfirmLine).setOnClickListener {
+            confirmSelection()
+        }
+        findViewById<com.google.android.material.button.MaterialButton>(R.id.btnConfirmSystem).setOnClickListener {
             confirmSelection()
         }
     }
@@ -153,5 +163,11 @@ class WidgetConfigActivity : Activity() {
         }
         setResult(RESULT_OK, resultValue)
         finish()
+    }
+
+    private fun getDefaultLocName(i: Int) = when(i) {
+        1 -> "梅龍宿舍"
+        2 -> "住家"
+        else -> "地點$i"
     }
 }

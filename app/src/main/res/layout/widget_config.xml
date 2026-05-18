@@ -99,6 +99,13 @@
         
 
 
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnConfirmColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="確認"
+            android:layout_marginTop="8dp" />
+
         <!-- YouTube -->
         <!-- richlink -->
         <TextView
@@ -632,6 +639,13 @@
 
         
 
+<com.google.android.material.button.MaterialButton
+            android:id="@+id/btnConfirmRichlink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="確認"
+            android:layout_marginTop="8dp" />
+
 <!-- LINE 訊息 -->
         <TextView
             android:layout_width="wrap_content"
@@ -894,6 +908,13 @@
 
         
 
+<com.google.android.material.button.MaterialButton
+            android:id="@+id/btnConfirmLine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="確認"
+            android:layout_marginTop="8dp" />
+
 <!-- 系統設定 -->
         <TextView
             android:layout_width="wrap_content"
@@ -971,7 +992,7 @@
             </TableRow>
         </TableLayout>
 <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnConfirm"
+            android:id="@+id/btnConfirmSystem"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="確認"

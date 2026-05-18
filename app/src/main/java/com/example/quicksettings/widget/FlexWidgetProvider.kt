@@ -9,12 +9,13 @@ import android.content.Intent
 import android.content.SharedPreferences
 import android.net.Uri
 import android.widget.RemoteViews
+import android.util.Log
 import com.example.quicksettings.SettingsActivity
 import com.example.quicksettings.R
 
 class FlexWidgetProvider : AppWidgetProvider() {
-
     companion object {
+        private const val TAG = "FlexWidget"
         const val PREFS_NAME = "widget_prefs"
         const val KEY_WIDGET_TYPE = "widget_type_"
 
@@ -55,31 +56,26 @@ class FlexWidgetProvider : AppWidgetProvider() {
         const val TYPE_COLOR_BLUE = "color_blue"
         const val TYPE_COLOR_RED = "color_red"
 
+        const val TYPE_LOC_1 = "loc_1"
+        const val TYPE_LOC_2 = "loc_2"
+        const val TYPE_LOC_3 = "loc_3"
+        const val TYPE_LOC_4 = "loc_4"
+        const val TYPE_LOC_5 = "loc_5"
+        const val TYPE_LOC_6 = "loc_6"
+
         fun updateWidget(context: Context, appWidgetManager: AppWidgetManager, appWidgetId: Int) {
             val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             val type = prefs.getString(KEY_WIDGET_TYPE + appWidgetId, TYPE_DEVELOPER) ?: TYPE_DEVELOPER
+            Log.d(TAG, "updateWidget id=$appWidgetId type=$type")
 
             val layoutRes = when (type) {
+                TYPE_COLOR_WHITE -> R.layout.widget_button_white
+                TYPE_COLOR_BLUE -> R.layout.widget_button_blue
+                TYPE_COLOR_RED -> R.layout.widget_button_red
+                TYPE_LOC_1, TYPE_LOC_2, TYPE_LOC_3, TYPE_LOC_4, TYPE_LOC_5, TYPE_LOC_6 -> R.layout.widget_button_loc
                 else -> R.layout.widget_button
             }
             val views = RemoteViews(context.packageName, layoutRes)
-
-            // Apply background color programmatically for all widget types
-            when (type) {
-                TYPE_COLOR_WHITE -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFFFFFFF.toInt())
-                TYPE_COLOR_BLUE -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFF2196F3.toInt())
-                TYPE_COLOR_RED -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFF44336.toInt())
-                TYPE_LINE_MSG_1, TYPE_LINE_MSG_2, TYPE_LINE_MSG_3, TYPE_LINE_MSG_4, TYPE_LINE_MSG_5,
-                TYPE_LINE_MSG_6, TYPE_LINE_MSG_7, TYPE_LINE_MSG_8, TYPE_LINE_MSG_9, TYPE_LINE_MSG_10,
-                TYPE_LINE_MSG_11, TYPE_LINE_MSG_12, TYPE_LINE_MSG_13, TYPE_LINE_MSG_14, TYPE_LINE_MSG_15 ->
-                    views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFC8E6C9.toInt())
-                TYPE_DEVELOPER, TYPE_NAVIGATION, TYPE_ACCESSIBILITY, TYPE_BACKTAP, TYPE_HOTSPOT ->
-                    views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFFFCDD2.toInt())
-                TYPE_YOUTUBE_1, TYPE_YOUTUBE_2, TYPE_YOUTUBE_3, TYPE_YOUTUBE_4, TYPE_YOUTUBE_5,
-                TYPE_YOUTUBE_6, TYPE_YOUTUBE_7, TYPE_YOUTUBE_8, TYPE_YOUTUBE_9, TYPE_YOUTUBE_10 ->
-                    views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFFFCDD2.toInt())
-                else -> views.setInt(R.id.widget_container, "setBackgroundColor", 0xFFFFCDD2.toInt())
-            }
 
             val name = when (type) {
                 TYPE_LINE_MSG_1 -> getLineMsg(context, 1)
@@ -112,6 +108,12 @@ class FlexWidgetProvider : AppWidgetProvider() {
                 TYPE_YOUTUBE_8 -> getYouTubeName(context, 8)
                 TYPE_YOUTUBE_9 -> getYouTubeName(context, 9)
                 TYPE_YOUTUBE_10 -> getYouTubeName(context, 10)
+                TYPE_LOC_1 -> getLocName(context, 1)
+                TYPE_LOC_2 -> getLocName(context, 2)
+                TYPE_LOC_3 -> getLocName(context, 3)
+                TYPE_LOC_4 -> getLocName(context, 4)
+                TYPE_LOC_5 -> getLocName(context, 5)
+                TYPE_LOC_6 -> getLocName(context, 6)
                 TYPE_COLOR_WHITE -> "白色"
                 TYPE_COLOR_BLUE -> "藍色"
                 TYPE_COLOR_RED -> "紅色"
@@ -163,6 +165,12 @@ class FlexWidgetProvider : AppWidgetProvider() {
                 TYPE_YOUTUBE_8 -> createYouTubeIntent(getYouTubeId(context, 8))
                 TYPE_YOUTUBE_9 -> createYouTubeIntent(getYouTubeId(context, 9))
                 TYPE_YOUTUBE_10 -> createYouTubeIntent(getYouTubeId(context, 10))
+                TYPE_LOC_1 -> createLocIntent(getLocLat(context, 1), getLocLng(context, 1))
+                TYPE_LOC_2 -> createLocIntent(getLocLat(context, 2), getLocLng(context, 2))
+                TYPE_LOC_3 -> createLocIntent(getLocLat(context, 3), getLocLng(context, 3))
+                TYPE_LOC_4 -> createLocIntent(getLocLat(context, 4), getLocLng(context, 4))
+                TYPE_LOC_5 -> createLocIntent(getLocLat(context, 5), getLocLng(context, 5))
+                TYPE_LOC_6 -> createLocIntent(getLocLat(context, 6), getLocLng(context, 6))
                 TYPE_COLOR_WHITE, TYPE_COLOR_BLUE, TYPE_COLOR_RED -> Intent(context, SettingsActivity::class.java)
                 else -> Intent(context, SettingsActivity::class.java)
             }.apply {
