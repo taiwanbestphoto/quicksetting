@@ -61,6 +61,7 @@
         android:layout_height="match_parent">
 
         <GridLayout
+            android:id="@+id/gridLayout"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:columnCount="5"
@@ -71,13 +72,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube1"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -105,13 +106,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube2"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -139,13 +140,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube3"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -173,13 +174,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube4"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -207,13 +208,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube5"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -241,13 +242,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube6"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -275,13 +276,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube7"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -309,13 +310,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube8"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -343,13 +344,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube9"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -377,13 +378,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube10"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -411,13 +412,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube11"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -445,13 +446,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube12"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -479,13 +480,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube13"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -513,13 +514,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube14"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -547,13 +548,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube15"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -581,13 +582,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube16"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -615,13 +616,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube17"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -649,13 +650,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube18"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -683,13 +684,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube19"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -717,13 +718,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube20"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -751,13 +752,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube21"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -785,13 +786,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube22"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -819,13 +820,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube23"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -853,13 +854,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube24"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -887,13 +888,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube25"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -921,13 +922,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube26"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -955,13 +956,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube27"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -989,13 +990,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube28"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -1023,13 +1024,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube29"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -1057,13 +1058,13 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardYoutube30"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
                 app:cardElevation="2dp"
                 app:cardCornerRadius="12dp"
-                app:cardBackgroundColor="#FFCDD2">
+                app:cardBackgroundColor="#C8E6C9">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -1091,7 +1092,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg1"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1123,7 +1124,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg2"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1155,7 +1156,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg3"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1187,7 +1188,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg4"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1219,7 +1220,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg5"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1252,7 +1253,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg6"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1284,7 +1285,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg7"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1316,7 +1317,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg8"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1348,7 +1349,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg9"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1380,7 +1381,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg10"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1413,7 +1414,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg11"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1446,7 +1447,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg12"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1479,7 +1480,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg13"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1512,7 +1513,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg14"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1545,7 +1546,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLineMsg15"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1580,7 +1581,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardDeveloper"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1612,7 +1613,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardNavigation"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1644,7 +1645,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardAccessibility"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1676,7 +1677,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardBackTap"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1708,7 +1709,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardHotspot"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1741,7 +1742,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardLanguage"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"
@@ -1774,7 +1775,7 @@
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardInputMethod"
                 android:layout_width="0dp"
-                android:layout_height="47dp"
+                android:layout_height="94dp"
                 android:layout_columnWeight="1"
                 android:layout_rowWeight="1"
                 android:layout_margin="4dp"

@@ -92,56 +92,56 @@ class FlexWidgetProvider : AppWidgetProvider() {
             val views = RemoteViews(context.packageName, layoutRes)
 
             val name = when (type) {
-                TYPE_LINE_MSG_1 -> getLineMsg(context, 1)
-                TYPE_LINE_MSG_2 -> getLineMsg(context, 2)
-                TYPE_LINE_MSG_3 -> getLineMsg(context, 3)
-                TYPE_LINE_MSG_4 -> getLineMsg(context, 4)
-                TYPE_LINE_MSG_5 -> getLineMsg(context, 5)
-                TYPE_LINE_MSG_6 -> getLineMsg(context, 6)
-                TYPE_LINE_MSG_7 -> getLineMsg(context, 7)
-                TYPE_LINE_MSG_8 -> getLineMsg(context, 8)
-                TYPE_LINE_MSG_9 -> getLineMsg(context, 9)
-                TYPE_LINE_MSG_10 -> getLineMsg(context, 10)
-                TYPE_LINE_MSG_11 -> getLineMsg(context, 11)
-                TYPE_LINE_MSG_12 -> getLineMsg(context, 12)
-                TYPE_LINE_MSG_13 -> getLineMsg(context, 13)
-                TYPE_LINE_MSG_14 -> getLineMsg(context, 14)
-                TYPE_LINE_MSG_15 -> getLineMsg(context, 15)
+                TYPE_LINE_MSG_1 -> getSlotName(context, 31)
+                TYPE_LINE_MSG_2 -> getSlotName(context, 32)
+                TYPE_LINE_MSG_3 -> getSlotName(context, 33)
+                TYPE_LINE_MSG_4 -> getSlotName(context, 34)
+                TYPE_LINE_MSG_5 -> getSlotName(context, 35)
+                TYPE_LINE_MSG_6 -> getSlotName(context, 36)
+                TYPE_LINE_MSG_7 -> getSlotName(context, 37)
+                TYPE_LINE_MSG_8 -> getSlotName(context, 38)
+                TYPE_LINE_MSG_9 -> getSlotName(context, 39)
+                TYPE_LINE_MSG_10 -> getSlotName(context, 40)
+                TYPE_LINE_MSG_11 -> getSlotName(context, 41)
+                TYPE_LINE_MSG_12 -> getSlotName(context, 42)
+                TYPE_LINE_MSG_13 -> getSlotName(context, 43)
+                TYPE_LINE_MSG_14 -> getSlotName(context, 44)
+                TYPE_LINE_MSG_15 -> getSlotName(context, 45)
                 TYPE_DEVELOPER -> "開發人員"
                 TYPE_NAVIGATION -> "導航方式"
                 TYPE_ACCESSIBILITY -> "無障礙"
                 TYPE_BACKTAP -> "背部輕敲"
                 TYPE_HOTSPOT -> "熱點"
-                TYPE_YOUTUBE_1 -> getYouTubeName(context, 1)
-                TYPE_YOUTUBE_2 -> getYouTubeName(context, 2)
-                TYPE_YOUTUBE_3 -> getYouTubeName(context, 3)
-                TYPE_YOUTUBE_4 -> getYouTubeName(context, 4)
-                TYPE_YOUTUBE_5 -> getYouTubeName(context, 5)
-                TYPE_YOUTUBE_6 -> getYouTubeName(context, 6)
-                TYPE_YOUTUBE_7 -> getYouTubeName(context, 7)
-                TYPE_YOUTUBE_8 -> getYouTubeName(context, 8)
-                TYPE_YOUTUBE_9 -> getYouTubeName(context, 9)
-                TYPE_YOUTUBE_10 -> getYouTubeName(context, 10)
-                TYPE_YOUTUBE_11 -> getYouTubeName(context, 11)
-                TYPE_YOUTUBE_12 -> getYouTubeName(context, 12)
-                TYPE_YOUTUBE_13 -> getYouTubeName(context, 13)
-                TYPE_YOUTUBE_14 -> getYouTubeName(context, 14)
-                TYPE_YOUTUBE_15 -> getYouTubeName(context, 15)
-                TYPE_YOUTUBE_16 -> getYouTubeName(context, 16)
-                TYPE_YOUTUBE_17 -> getYouTubeName(context, 17)
-                TYPE_YOUTUBE_18 -> getYouTubeName(context, 18)
-                TYPE_YOUTUBE_19 -> getYouTubeName(context, 19)
-                TYPE_YOUTUBE_20 -> getYouTubeName(context, 20)
-                TYPE_YOUTUBE_21 -> getYouTubeName(context, 21)
-                TYPE_YOUTUBE_22 -> getYouTubeName(context, 22)
-                TYPE_YOUTUBE_23 -> getYouTubeName(context, 23)
-                TYPE_YOUTUBE_24 -> getYouTubeName(context, 24)
-                TYPE_YOUTUBE_25 -> getYouTubeName(context, 25)
-                TYPE_YOUTUBE_26 -> getYouTubeName(context, 26)
-                TYPE_YOUTUBE_27 -> getYouTubeName(context, 27)
-                TYPE_YOUTUBE_28 -> getYouTubeName(context, 28)
-                TYPE_YOUTUBE_29 -> getYouTubeName(context, 29)
-                TYPE_YOUTUBE_30 -> getYouTubeName(context, 30)
+                TYPE_YOUTUBE_1 -> getSlotName(context, 1)
+                TYPE_YOUTUBE_2 -> getSlotName(context, 2)
+                TYPE_YOUTUBE_3 -> getSlotName(context, 3)
+                TYPE_YOUTUBE_4 -> getSlotName(context, 4)
+                TYPE_YOUTUBE_5 -> getSlotName(context, 5)
+                TYPE_YOUTUBE_6 -> getSlotName(context, 6)
+                TYPE_YOUTUBE_7 -> getSlotName(context, 7)
+                TYPE_YOUTUBE_8 -> getSlotName(context, 8)
+                TYPE_YOUTUBE_9 -> getSlotName(context, 9)
+                TYPE_YOUTUBE_10 -> getSlotName(context, 10)
+                TYPE_YOUTUBE_11 -> getSlotName(context, 11)
+                TYPE_YOUTUBE_12 -> getSlotName(context, 12)
+                TYPE_YOUTUBE_13 -> getSlotName(context, 13)
+                TYPE_YOUTUBE_14 -> getSlotName(context, 14)
+                TYPE_YOUTUBE_15 -> getSlotName(context, 15)
+                TYPE_YOUTUBE_16 -> getSlotName(context, 16)
+                TYPE_YOUTUBE_17 -> getSlotName(context, 17)
+                TYPE_YOUTUBE_18 -> getSlotName(context, 18)
+                TYPE_YOUTUBE_19 -> getSlotName(context, 19)
+                TYPE_YOUTUBE_20 -> getSlotName(context, 20)
+                TYPE_YOUTUBE_21 -> getSlotName(context, 21)
+                TYPE_YOUTUBE_22 -> getSlotName(context, 22)
+                TYPE_YOUTUBE_23 -> getSlotName(context, 23)
+                TYPE_YOUTUBE_24 -> getSlotName(context, 24)
+                TYPE_YOUTUBE_25 -> getSlotName(context, 25)
+                TYPE_YOUTUBE_26 -> getSlotName(context, 26)
+                TYPE_YOUTUBE_27 -> getSlotName(context, 27)
+                TYPE_YOUTUBE_28 -> getSlotName(context, 28)
+                TYPE_YOUTUBE_29 -> getSlotName(context, 29)
+                TYPE_YOUTUBE_30 -> getSlotName(context, 30)
                 TYPE_LOC_1 -> getLocName(context, 1)
                 TYPE_LOC_2 -> getLocName(context, 2)
                 TYPE_LOC_3 -> getLocName(context, 3)
@@ -166,56 +166,60 @@ class FlexWidgetProvider : AppWidgetProvider() {
 
         private fun createActionIntent(context: Context, type: String): Intent {
             return when (type) {
-                TYPE_LINE_MSG_1 -> createLineMsgIntent(getLineMsg(context, 1))
-                TYPE_LINE_MSG_2 -> createLineMsgIntent(getLineMsg(context, 2))
-                TYPE_LINE_MSG_3 -> createLineMsgIntent(getLineMsg(context, 3))
-                TYPE_LINE_MSG_4 -> createLineMsgIntent(getLineMsg(context, 4))
-                TYPE_LINE_MSG_5 -> createLineMsgIntent(getLineMsg(context, 5))
-                TYPE_LINE_MSG_6 -> createLineMsgIntent(getLineMsg(context, 6))
-                TYPE_LINE_MSG_7 -> createLineMsgIntent(getLineMsg(context, 7))
-                TYPE_LINE_MSG_8 -> createLineMsgIntent(getLineMsg(context, 8))
-                TYPE_LINE_MSG_9 -> createLineMsgIntent(getLineMsg(context, 9))
-                TYPE_LINE_MSG_10 -> createLineMsgIntent(getLineMsg(context, 10))
-                TYPE_LINE_MSG_11 -> createLineMsgIntent(getLineMsg(context, 11))
-                TYPE_LINE_MSG_12 -> createLineMsgIntent(getLineMsg(context, 12))
-                TYPE_LINE_MSG_13 -> createLineMsgIntent(getLineMsg(context, 13))
-                TYPE_LINE_MSG_14 -> createLineMsgIntent(getLineMsg(context, 14))
-                TYPE_LINE_MSG_15 -> createLineMsgIntent(getLineMsg(context, 15))
+                // LINE_MSG types (slot 31-45) - 使用統一槽位
+                TYPE_LINE_MSG_1 -> createSlotIntent(context, 31)
+                TYPE_LINE_MSG_2 -> createSlotIntent(context, 32)
+                TYPE_LINE_MSG_3 -> createSlotIntent(context, 33)
+                TYPE_LINE_MSG_4 -> createSlotIntent(context, 34)
+                TYPE_LINE_MSG_5 -> createSlotIntent(context, 35)
+                TYPE_LINE_MSG_6 -> createSlotIntent(context, 36)
+                TYPE_LINE_MSG_7 -> createSlotIntent(context, 37)
+                TYPE_LINE_MSG_8 -> createSlotIntent(context, 38)
+                TYPE_LINE_MSG_9 -> createSlotIntent(context, 39)
+                TYPE_LINE_MSG_10 -> createSlotIntent(context, 40)
+                TYPE_LINE_MSG_11 -> createSlotIntent(context, 41)
+                TYPE_LINE_MSG_12 -> createSlotIntent(context, 42)
+                TYPE_LINE_MSG_13 -> createSlotIntent(context, 43)
+                TYPE_LINE_MSG_14 -> createSlotIntent(context, 44)
+                TYPE_LINE_MSG_15 -> createSlotIntent(context, 45)
+                // 系統設定
                 TYPE_DEVELOPER -> createDeveloperIntent()
                 TYPE_NAVIGATION -> createNavigationIntent()
                 TYPE_ACCESSIBILITY -> createAccessibilityIntent()
                 TYPE_BACKTAP -> createBackTapIntent()
                 TYPE_HOTSPOT -> createHotspotIntent()
-                TYPE_YOUTUBE_1 -> createYouTubeIntent(getYouTubeId(context, 1))
-                TYPE_YOUTUBE_2 -> createYouTubeIntent(getYouTubeId(context, 2))
-                TYPE_YOUTUBE_3 -> createYouTubeIntent(getYouTubeId(context, 3))
-                TYPE_YOUTUBE_4 -> createYouTubeIntent(getYouTubeId(context, 4))
-                TYPE_YOUTUBE_5 -> createYouTubeIntent(getYouTubeId(context, 5))
-                TYPE_YOUTUBE_6 -> createYouTubeIntent(getYouTubeId(context, 6))
-                TYPE_YOUTUBE_7 -> createYouTubeIntent(getYouTubeId(context, 7))
-                TYPE_YOUTUBE_8 -> createYouTubeIntent(getYouTubeId(context, 8))
-                TYPE_YOUTUBE_9 -> createYouTubeIntent(getYouTubeId(context, 9))
-                TYPE_YOUTUBE_10 -> createYouTubeIntent(getYouTubeId(context, 10))
-                TYPE_YOUTUBE_11 -> createYouTubeIntent(getYouTubeId(context, 11))
-                TYPE_YOUTUBE_12 -> createYouTubeIntent(getYouTubeId(context, 12))
-                TYPE_YOUTUBE_13 -> createYouTubeIntent(getYouTubeId(context, 13))
-                TYPE_YOUTUBE_14 -> createYouTubeIntent(getYouTubeId(context, 14))
-                TYPE_YOUTUBE_15 -> createYouTubeIntent(getYouTubeId(context, 15))
-                TYPE_YOUTUBE_16 -> createYouTubeIntent(getYouTubeId(context, 16))
-                TYPE_YOUTUBE_17 -> createYouTubeIntent(getYouTubeId(context, 17))
-                TYPE_YOUTUBE_18 -> createYouTubeIntent(getYouTubeId(context, 18))
-                TYPE_YOUTUBE_19 -> createYouTubeIntent(getYouTubeId(context, 19))
-                TYPE_YOUTUBE_20 -> createYouTubeIntent(getYouTubeId(context, 20))
-                TYPE_YOUTUBE_21 -> createYouTubeIntent(getYouTubeId(context, 21))
-                TYPE_YOUTUBE_22 -> createYouTubeIntent(getYouTubeId(context, 22))
-                TYPE_YOUTUBE_23 -> createYouTubeIntent(getYouTubeId(context, 23))
-                TYPE_YOUTUBE_24 -> createYouTubeIntent(getYouTubeId(context, 24))
-                TYPE_YOUTUBE_25 -> createYouTubeIntent(getYouTubeId(context, 25))
-                TYPE_YOUTUBE_26 -> createYouTubeIntent(getYouTubeId(context, 26))
-                TYPE_YOUTUBE_27 -> createYouTubeIntent(getYouTubeId(context, 27))
-                TYPE_YOUTUBE_28 -> createYouTubeIntent(getYouTubeId(context, 28))
-                TYPE_YOUTUBE_29 -> createYouTubeIntent(getYouTubeId(context, 29))
-                TYPE_YOUTUBE_30 -> createYouTubeIntent(getYouTubeId(context, 30))
+                // YouTube types (slot 1-30) - 使用統一槽位
+                TYPE_YOUTUBE_1 -> createSlotIntent(context, 1)
+                TYPE_YOUTUBE_2 -> createSlotIntent(context, 2)
+                TYPE_YOUTUBE_3 -> createSlotIntent(context, 3)
+                TYPE_YOUTUBE_4 -> createSlotIntent(context, 4)
+                TYPE_YOUTUBE_5 -> createSlotIntent(context, 5)
+                TYPE_YOUTUBE_6 -> createSlotIntent(context, 6)
+                TYPE_YOUTUBE_7 -> createSlotIntent(context, 7)
+                TYPE_YOUTUBE_8 -> createSlotIntent(context, 8)
+                TYPE_YOUTUBE_9 -> createSlotIntent(context, 9)
+                TYPE_YOUTUBE_10 -> createSlotIntent(context, 10)
+                TYPE_YOUTUBE_11 -> createSlotIntent(context, 11)
+                TYPE_YOUTUBE_12 -> createSlotIntent(context, 12)
+                TYPE_YOUTUBE_13 -> createSlotIntent(context, 13)
+                TYPE_YOUTUBE_14 -> createSlotIntent(context, 14)
+                TYPE_YOUTUBE_15 -> createSlotIntent(context, 15)
+                TYPE_YOUTUBE_16 -> createSlotIntent(context, 16)
+                TYPE_YOUTUBE_17 -> createSlotIntent(context, 17)
+                TYPE_YOUTUBE_18 -> createSlotIntent(context, 18)
+                TYPE_YOUTUBE_19 -> createSlotIntent(context, 19)
+                TYPE_YOUTUBE_20 -> createSlotIntent(context, 20)
+                TYPE_YOUTUBE_21 -> createSlotIntent(context, 21)
+                TYPE_YOUTUBE_22 -> createSlotIntent(context, 22)
+                TYPE_YOUTUBE_23 -> createSlotIntent(context, 23)
+                TYPE_YOUTUBE_24 -> createSlotIntent(context, 24)
+                TYPE_YOUTUBE_25 -> createSlotIntent(context, 25)
+                TYPE_YOUTUBE_26 -> createSlotIntent(context, 26)
+                TYPE_YOUTUBE_27 -> createSlotIntent(context, 27)
+                TYPE_YOUTUBE_28 -> createSlotIntent(context, 28)
+                TYPE_YOUTUBE_29 -> createSlotIntent(context, 29)
+                TYPE_YOUTUBE_30 -> createSlotIntent(context, 30)
+                // 地點
                 TYPE_LOC_1 -> createLocIntent(getLocLat(context, 1), getLocLng(context, 1))
                 TYPE_LOC_2 -> createLocIntent(getLocLat(context, 2), getLocLng(context, 2))
                 TYPE_LOC_3 -> createLocIntent(getLocLat(context, 3), getLocLng(context, 3))
@@ -228,6 +232,23 @@ class FlexWidgetProvider : AppWidgetProvider() {
             }
         }
 
+        // 統一槽位意圖 - 根據內容自動判斷是 LINE 還是 richlink
+        private fun createSlotIntent(context: Context, slotIndex: Int): Intent {
+            val name = getSlotName(context, slotIndex)
+            val url = getSlotUrl(context, slotIndex)
+            return when {
+                name.isNotBlank() && url.isBlank() -> {
+                    // LINE 訊息
+                    Intent(Intent.ACTION_VIEW, Uri.parse("line://msg/text/${Uri.encode(name)}"))
+                }
+                name.isNotBlank() && url.isNotBlank() -> {
+                    // richlink - URL 開頭
+                    Intent(Intent.ACTION_VIEW, Uri.parse(url))
+                }
+                else -> Intent(context, SettingsActivity::class.java)
+            }
+        }
+
         private fun createLineMsgIntent(msg: String): Intent {
             return Intent(Intent.ACTION_VIEW, Uri.parse("line://msg/text/${Uri.encode(msg)}"))
         }
@@ -237,6 +258,10 @@ class FlexWidgetProvider : AppWidgetProvider() {
                 setPackage("com.google.android.apps.maps")
             }
         }
+
+        private fun getLocName(context: Context, i: Int) = getPrefs(context).getString(SettingsActivity.getLocNameKey(i), getDefaultLocName(i)) ?: getDefaultLocName(i)
+        private fun getLocLat(context: Context, i: Int) = getPrefs(context).getString(SettingsActivity.getLocLatKey(i), getDefaultLocLat(i))?.toDoubleOrNull() ?: 0.0
+        private fun getLocLng(context: Context, i: Int) = getPrefs(context).getString(SettingsActivity.getLocLngKey(i), getDefaultLocLng(i))?.toDoubleOrNull() ?: 0.0
 
         private fun createDeveloperIntent(): Intent {
             return try {
@@ -301,33 +326,83 @@ class FlexWidgetProvider : AppWidgetProvider() {
         }
 
         private fun createYouTubeIntent(videoIdOrUrl: String): Intent {
-            // 必須是完整 URL 才能開啟
             return Intent(Intent.ACTION_VIEW, Uri.parse(videoIdOrUrl)).apply {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             }
         }
 
-        private fun getYouTubeId(context: Context, i: Int) = getPrefs(context).getString("youtube_id_$i", getDefaultYouTubeId(i)) ?: getDefaultYouTubeId(i)
+        // 統一槽位讀取
+        // Slot 1-30: YouTube/richlink
+        // Slot 31-45: LINE 訊息
+        private fun getSlotName(context: Context, slotIndex: Int): String {
+            return getPrefs(context).getString(SettingsActivity.getSlotNameKey(slotIndex), getDefaultSlotName(slotIndex)) ?: getDefaultSlotName(slotIndex)
+        }
 
-        private fun getYouTubeName(context: Context, i: Int) = getPrefs(context).getString("youtube_name_$i", "richlink $i") ?: "richlink $i"
+        private fun getSlotUrl(context: Context, slotIndex: Int): String {
+            return getPrefs(context).getString(SettingsActivity.getSlotUrlKey(slotIndex), "") ?: ""
+        }
 
-        private fun getDefaultYouTubeId(i: Int) = when(i) {
-            1 -> "dQw4w9WgXcQ"
-            else -> ""
+        private fun isLineMsg(context: Context, slotIndex: Int): Boolean {
+            val name = getSlotName(context, slotIndex)
+            val url = getSlotUrl(context, slotIndex)
+            return name.isNotBlank() && url.isBlank()
+        }
+
+        private fun isRichlink(context: Context, slotIndex: Int): Boolean {
+            val name = getSlotName(context, slotIndex)
+            val url = getSlotUrl(context, slotIndex)
+            return name.isNotBlank() && url.isNotBlank()
         }
 
         private fun getPrefs(context: Context): SharedPreferences = context.getSharedPreferences(SettingsActivity.PREFS_NAME, Context.MODE_PRIVATE)
 
-        private fun getLineMsg(context: Context, i: Int) = getPrefs(context).getString(SettingsActivity.getLineMsgKey(i), getDefaultLineMsg(i)) ?: getDefaultLineMsg(i)
-
-        private fun getLocName(context: Context, i: Int) = getPrefs(context).getString(SettingsActivity.getLocNameKey(i), getDefaultLocName(i)) ?: getDefaultLocName(i)
-        private fun getLocLat(context: Context, i: Int) = getPrefs(context).getString(SettingsActivity.getLocLatKey(i), getDefaultLocLat(i))?.toDoubleOrNull() ?: 0.0
-        private fun getLocLng(context: Context, i: Int) = getPrefs(context).getString(SettingsActivity.getLocLngKey(i), getDefaultLocLng(i))?.toDoubleOrNull() ?: 0.0
-
-        private fun getDefaultLineMsg(i: Int) = when(i) {
-            1 -> "請幫我開門"
-            2 -> "我到了"
-            else -> "訊息$i"
+        private fun getDefaultSlotName(i: Int) = when(i) {
+            1 -> "richlink 1"
+            2 -> "richlink 2"
+            3 -> "richlink 3"
+            4 -> "richlink 4"
+            5 -> "richlink 5"
+            6 -> "richlink 6"
+            7 -> "richlink 7"
+            8 -> "richlink 8"
+            9 -> "richlink 9"
+            10 -> "richlink 10"
+            11 -> "richlink 11"
+            12 -> "richlink 12"
+            13 -> "richlink 13"
+            14 -> "richlink 14"
+            15 -> "richlink 15"
+            16 -> "richlink 16"
+            17 -> "richlink 17"
+            18 -> "richlink 18"
+            19 -> "richlink 19"
+            20 -> "richlink 20"
+            21 -> "richlink 21"
+            22 -> "richlink 22"
+            23 -> "richlink 23"
+            24 -> "richlink 24"
+            25 -> "richlink 25"
+            26 -> "richlink 26"
+            27 -> "richlink 27"
+            28 -> "richlink 28"
+            29 -> "richlink 29"
+            30 -> "richlink 30"
+            31 -> "請幫我開門"
+            32 -> "我到了"
+            33 -> "訊息33"
+            34 -> "訊息34"
+            35 -> "訊息35"
+            36 -> "訊息36"
+            37 -> "訊息37"
+            38 -> "訊息38"
+            39 -> "訊息39"
+            40 -> "訊息40"
+            41 -> "訊息41"
+            42 -> "訊息42"
+            43 -> "訊息43"
+            44 -> "訊息44"
+            45 -> "訊息45"
+            else -> "slot $i"
         }
 
         private fun getDefaultLocName(i: Int) = when(i) {

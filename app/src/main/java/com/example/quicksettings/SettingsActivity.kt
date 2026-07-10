@@ -19,7 +19,16 @@ class SettingsActivity : AppCompatActivity() {
 
     companion object {
         const val PREFS_NAME = "quick_settings_prefs"
+        const val KEY_GRID_COLUMNS = "grid_columns"
+        const val KEY_FONT_SIZE = "font_size"
+        const val DEFAULT_GRID_COLUMNS = 5
+        const val DEFAULT_FONT_SIZE = 12
 
+        // 統一槽位鍵值（45個槽位）
+        fun getSlotNameKey(i: Int) = "slot_name_$i"
+        fun getSlotUrlKey(i: Int) = "slot_url_$i"
+
+        // 舊的鍵值（保持向後相容）
         fun getLineMsgKey(i: Int) = "line_msg_$i"
         fun getLocNameKey(i: Int) = "loc_name_$i"
         fun getLocLatKey(i: Int) = "loc_lat_$i"
@@ -41,8 +50,18 @@ class SettingsActivity : AppCompatActivity() {
     }
 
     private fun loadSettings() {
-        // Settings page now uses long-press on main screen to edit
-        // Only Debug mode and About are available here
+        // Load grid columns setting
+        val gridColumns = prefs.getInt(KEY_GRID_COLUMNS, DEFAULT_GRID_COLUMNS)
+        when (gridColumns) {
+            3 -> binding.radio3Col.isChecked = true
+            4 -> binding.radio4Col.isChecked = true
+            else -> binding.radio5Col.isChecked = true
+        }
+
+        // Load font size setting
+        val fontSize = prefs.getInt(KEY_FONT_SIZE, DEFAULT_FONT_SIZE)
+        binding.sliderFontSize.value = fontSize.toFloat()
+        binding.textFontSizeValue.text = "$fontSize SP"
     }
 
     private fun setupListeners() {
@@ -60,6 +79,32 @@ class SettingsActivity : AppCompatActivity() {
 
         binding.btnImportSettings.setOnClickListener {
             importSettings()
+        }
+
+        binding.btnSaveReturn.setOnClickListener {
+            setResult(RESULT_OK)
+            finish()
+        }
+
+        // Grid columns radio group
+        binding.radioGroupGrid.setOnCheckedChangeListener { _, checkedId ->
+            val columns = when (checkedId) {
+                binding.radio3Col.id -> 3
+                binding.radio4Col.id -> 4
+                else -> 5
+            }
+            prefs.edit().putInt(KEY_GRID_COLUMNS, columns).apply()
+            DebugLog.i("SettingsActivity", "Grid columns set to $columns")
+        }
+
+        // Font size slider
+        binding.sliderFontSize.addOnChangeListener { _, value, fromUser ->
+            val fontSize = value.toInt()
+            binding.textFontSizeValue.text = "$fontSize SP"
+            if (fromUser) {
+                prefs.edit().putInt(KEY_FONT_SIZE, fontSize).apply()
+                DebugLog.i("SettingsActivity", "Font size set to $fontSize SP")
+            }
         }
     }
 

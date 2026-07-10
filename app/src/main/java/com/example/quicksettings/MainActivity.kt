@@ -24,6 +24,7 @@ class MainActivity : AppCompatActivity() {
 
     companion object {
         private const val REQUEST_PICK_WIDGET = 1001
+        private const val REQUEST_SETTINGS = 1002
     }
 
     private lateinit var binding: ActivityMainBinding
@@ -61,118 +62,174 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun loadAndBindData() {
-        // LINE 訊息 1-15
-        val lineMsgs = (1..15).map { i ->
-            prefs.getString(SettingsActivity.getLineMsgKey(i), getDefaultLineMsg(i)) ?: getDefaultLineMsg(i)
+        // 統一槽位 1-45
+        // 1-30: YouTube/richlink
+        // 31-45: LINE 訊息
+        val slots = (1..45).map { i ->
+            val name = prefs.getString(SettingsActivity.getSlotNameKey(i), getDefaultSlotName(i)) ?: getDefaultSlotName(i)
+            val url = prefs.getString(SettingsActivity.getSlotUrlKey(i), "") ?: ""
+            SlotData(name, url)
         }
 
-        // YouTube 1-30 (名稱 + 影片ID)
-        val youtubeSlots = (1..30).map { i ->
-            val name = prefs.getString("youtube_name_$i", "richlink $i") ?: "richlink $i"
-            val videoId = prefs.getString("youtube_id_$i", getDefaultYouTubeId(i)) ?: getDefaultYouTubeId(i)
-            Pair(name, videoId)
-        }
+        // 更新 UI - YouTube 1-30
+        binding.textYoutube1.text = slots[0].displayText
+        binding.textYoutube2.text = slots[1].displayText
+        binding.textYoutube3.text = slots[2].displayText
+        binding.textYoutube4.text = slots[3].displayText
+        binding.textYoutube5.text = slots[4].displayText
+        binding.textYoutube6.text = slots[5].displayText
+        binding.textYoutube7.text = slots[6].displayText
+        binding.textYoutube8.text = slots[7].displayText
+        binding.textYoutube9.text = slots[8].displayText
+        binding.textYoutube10.text = slots[9].displayText
+        binding.textYoutube11.text = slots[10].displayText
+        binding.textYoutube12.text = slots[11].displayText
+        binding.textYoutube13.text = slots[12].displayText
+        binding.textYoutube14.text = slots[13].displayText
+        binding.textYoutube15.text = slots[14].displayText
+        binding.textYoutube16.text = slots[15].displayText
+        binding.textYoutube17.text = slots[16].displayText
+        binding.textYoutube18.text = slots[17].displayText
+        binding.textYoutube19.text = slots[18].displayText
+        binding.textYoutube20.text = slots[19].displayText
+        binding.textYoutube21.text = slots[20].displayText
+        binding.textYoutube22.text = slots[21].displayText
+        binding.textYoutube23.text = slots[22].displayText
+        binding.textYoutube24.text = slots[23].displayText
+        binding.textYoutube25.text = slots[24].displayText
+        binding.textYoutube26.text = slots[25].displayText
+        binding.textYoutube27.text = slots[26].displayText
+        binding.textYoutube28.text = slots[27].displayText
+        binding.textYoutube29.text = slots[28].displayText
+        binding.textYoutube30.text = slots[29].displayText
 
-        // 更新 UI - LINE 訊息
-        binding.textLineMsg1.text = lineMsgs[0]
-        binding.textLineMsg2.text = lineMsgs[1]
-        binding.textLineMsg3.text = lineMsgs[2]
-        binding.textLineMsg4.text = lineMsgs[3]
-        binding.textLineMsg5.text = lineMsgs[4]
-        binding.textLineMsg6.text = lineMsgs[5]
-        binding.textLineMsg7.text = lineMsgs[6]
-        binding.textLineMsg8.text = lineMsgs[7]
-        binding.textLineMsg9.text = lineMsgs[8]
-        binding.textLineMsg10.text = lineMsgs[9]
-        binding.textLineMsg11.text = lineMsgs[10]
-        binding.textLineMsg12.text = lineMsgs[11]
-        binding.textLineMsg13.text = lineMsgs[12]
-        binding.textLineMsg14.text = lineMsgs[13]
-        binding.textLineMsg15.text = lineMsgs[14]
-
-        // 更新 UI - YouTube
-        binding.textYoutube1.text = youtubeSlots[0].first
-        binding.textYoutube2.text = youtubeSlots[1].first
-        binding.textYoutube3.text = youtubeSlots[2].first
-        binding.textYoutube4.text = youtubeSlots[3].first
-        binding.textYoutube5.text = youtubeSlots[4].first
-        binding.textYoutube6.text = youtubeSlots[5].first
-        binding.textYoutube7.text = youtubeSlots[6].first
-        binding.textYoutube8.text = youtubeSlots[7].first
-        binding.textYoutube9.text = youtubeSlots[8].first
-        binding.textYoutube10.text = youtubeSlots[9].first
-        binding.textYoutube11.text = youtubeSlots[10].first
-        binding.textYoutube12.text = youtubeSlots[11].first
-        binding.textYoutube13.text = youtubeSlots[12].first
-        binding.textYoutube14.text = youtubeSlots[13].first
-        binding.textYoutube15.text = youtubeSlots[14].first
-        binding.textYoutube16.text = youtubeSlots[15].first
-        binding.textYoutube17.text = youtubeSlots[16].first
-        binding.textYoutube18.text = youtubeSlots[17].first
-        binding.textYoutube19.text = youtubeSlots[18].first
-        binding.textYoutube20.text = youtubeSlots[19].first
-        binding.textYoutube21.text = youtubeSlots[20].first
-        binding.textYoutube22.text = youtubeSlots[21].first
-        binding.textYoutube23.text = youtubeSlots[22].first
-        binding.textYoutube24.text = youtubeSlots[23].first
-        binding.textYoutube25.text = youtubeSlots[24].first
-        binding.textYoutube26.text = youtubeSlots[25].first
-        binding.textYoutube27.text = youtubeSlots[26].first
-        binding.textYoutube28.text = youtubeSlots[27].first
-        binding.textYoutube29.text = youtubeSlots[28].first
-        binding.textYoutube30.text = youtubeSlots[29].first
+        // 更新 UI - LINE 訊息 1-15 (slot 31-45)
+        binding.textLineMsg1.text = slots[30].displayText
+        binding.textLineMsg2.text = slots[31].displayText
+        binding.textLineMsg3.text = slots[32].displayText
+        binding.textLineMsg4.text = slots[33].displayText
+        binding.textLineMsg5.text = slots[34].displayText
+        binding.textLineMsg6.text = slots[35].displayText
+        binding.textLineMsg7.text = slots[36].displayText
+        binding.textLineMsg8.text = slots[37].displayText
+        binding.textLineMsg9.text = slots[38].displayText
+        binding.textLineMsg10.text = slots[39].displayText
+        binding.textLineMsg11.text = slots[40].displayText
+        binding.textLineMsg12.text = slots[41].displayText
+        binding.textLineMsg13.text = slots[42].displayText
+        binding.textLineMsg14.text = slots[43].displayText
+        binding.textLineMsg15.text = slots[44].displayText
 
         // 更新熱點文字
         updateHotspotText()
 
+        // 套用檢視設定
+        applyViewSettings()
+
         // 設定點擊事件
-        setupClickListeners(lineMsgs, youtubeSlots)
+        setupClickListeners(slots)
     }
 
-    private fun setupClickListeners(lineMsgs: List<String>, youtubeSlots: List<Pair<String, String>>) {
-        // LINE 訊息按鈕 - 編輯模式選取，否則發送，長按修改
-        binding.cardLineMsg1.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_1", "cardLineMsg", 1) else sendLineMsg(lineMsgs[0]) }
-        binding.cardLineMsg1.setOnLongClickListener { showEditDialog(1, lineMsgs[0], "LINE訊息") { msg -> saveLineMsg(1, msg) }; true }
-        binding.cardLineMsg2.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_2", "cardLineMsg", 2) else sendLineMsg(lineMsgs[1]) }
-        binding.cardLineMsg2.setOnLongClickListener { showEditDialog(2, lineMsgs[1], "LINE訊息") { msg -> saveLineMsg(2, msg) }; true }
-        binding.cardLineMsg3.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_3", "cardLineMsg", 3) else sendLineMsg(lineMsgs[2]) }
-        binding.cardLineMsg3.setOnLongClickListener { showEditDialog(3, lineMsgs[2], "LINE訊息") { msg -> saveLineMsg(3, msg) }; true }
-        binding.cardLineMsg4.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_4", "cardLineMsg", 4) else sendLineMsg(lineMsgs[3]) }
-        binding.cardLineMsg4.setOnLongClickListener { showEditDialog(4, lineMsgs[3], "LINE訊息") { msg -> saveLineMsg(4, msg) }; true }
-        binding.cardLineMsg5.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_5", "cardLineMsg", 5) else sendLineMsg(lineMsgs[4]) }
-        binding.cardLineMsg5.setOnLongClickListener { showEditDialog(5, lineMsgs[4], "LINE訊息") { msg -> saveLineMsg(5, msg) }; true }
-        binding.cardLineMsg6.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_6", "cardLineMsg", 6) else sendLineMsg(lineMsgs[5]) }
-        binding.cardLineMsg6.setOnLongClickListener { showEditDialog(6, lineMsgs[5], "LINE訊息") { msg -> saveLineMsg(6, msg) }; true }
-        binding.cardLineMsg7.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_7", "cardLineMsg", 7) else sendLineMsg(lineMsgs[6]) }
-        binding.cardLineMsg7.setOnLongClickListener { showEditDialog(7, lineMsgs[6], "LINE訊息") { msg -> saveLineMsg(7, msg) }; true }
-        binding.cardLineMsg8.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_8", "cardLineMsg", 8) else sendLineMsg(lineMsgs[7]) }
-        binding.cardLineMsg8.setOnLongClickListener { showEditDialog(8, lineMsgs[7], "LINE訊息") { msg -> saveLineMsg(8, msg) }; true }
-        binding.cardLineMsg9.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_9", "cardLineMsg", 9) else sendLineMsg(lineMsgs[8]) }
-        binding.cardLineMsg9.setOnLongClickListener { showEditDialog(9, lineMsgs[8], "LINE訊息") { msg -> saveLineMsg(9, msg) }; true }
-        binding.cardLineMsg10.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_10", "cardLineMsg", 10) else sendLineMsg(lineMsgs[9]) }
-        binding.cardLineMsg10.setOnLongClickListener { showEditDialog(10, lineMsgs[9], "LINE訊息") { msg -> saveLineMsg(10, msg) }; true }
-        binding.cardLineMsg11.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_11", "cardLineMsg", 11) else sendLineMsg(lineMsgs[10]) }
-        binding.cardLineMsg11.setOnLongClickListener { showEditDialog(11, lineMsgs[10], "LINE訊息") { msg -> saveLineMsg(11, msg) }; true }
-        binding.cardLineMsg12.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_12", "cardLineMsg", 12) else sendLineMsg(lineMsgs[11]) }
-        binding.cardLineMsg12.setOnLongClickListener { showEditDialog(12, lineMsgs[11], "LINE訊息") { msg -> saveLineMsg(12, msg) }; true }
-        binding.cardLineMsg13.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_13", "cardLineMsg", 13) else sendLineMsg(lineMsgs[12]) }
-        binding.cardLineMsg13.setOnLongClickListener { showEditDialog(13, lineMsgs[12], "LINE訊息") { msg -> saveLineMsg(13, msg) }; true }
-        binding.cardLineMsg14.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_14", "cardLineMsg", 14) else sendLineMsg(lineMsgs[13]) }
-        binding.cardLineMsg14.setOnLongClickListener { showEditDialog(14, lineMsgs[13], "LINE訊息") { msg -> saveLineMsg(14, msg) }; true }
-        binding.cardLineMsg15.setOnClickListener { if (editMode) handleCardClick("cardLineMsg_15", "cardLineMsg", 15) else sendLineMsg(lineMsgs[14]) }
-        binding.cardLineMsg15.setOnLongClickListener { showEditDialog(15, lineMsgs[14], "LINE訊息") { msg -> saveLineMsg(15, msg) }; true }
+    data class SlotData(val name: String, val url: String) {
+        val isLineMsg: Boolean get() = name.isNotBlank() && url.isBlank()
+        val isRichlink: Boolean get() = name.isNotBlank() && url.isNotBlank()
+        val displayText: String get() = name.ifBlank { "" }
+    }
 
-        // YouTube 按鈕 - 編輯模式選取，否則開啟，長按修改
+    private fun applyViewSettings() {
+        try {
+            val gridColumns = prefs.getInt(SettingsActivity.KEY_GRID_COLUMNS, SettingsActivity.DEFAULT_GRID_COLUMNS)
+            val fontSize = prefs.getInt(SettingsActivity.KEY_FONT_SIZE, SettingsActivity.DEFAULT_FONT_SIZE).toFloat()
+
+            // 設定 GridLayout 行數
+            binding.gridLayout.columnCount = gridColumns
+
+            // 設定所有文字尺寸 - 使用 binding 直接取得 view
+            setFontSizeForAllCards(fontSize)
+        } catch (e: Exception) {
+            DebugLog.e("MainActivity", "applyViewSettings failed", e)
+        }
+    }
+
+    private fun setFontSizeForAllCards(fontSize: Float) {
+        // YouTube cards - 直接使用 binding
+        binding.textYoutube1.textSize = fontSize
+        binding.textYoutube2.textSize = fontSize
+        binding.textYoutube3.textSize = fontSize
+        binding.textYoutube4.textSize = fontSize
+        binding.textYoutube5.textSize = fontSize
+        binding.textYoutube6.textSize = fontSize
+        binding.textYoutube7.textSize = fontSize
+        binding.textYoutube8.textSize = fontSize
+        binding.textYoutube9.textSize = fontSize
+        binding.textYoutube10.textSize = fontSize
+        binding.textYoutube11.textSize = fontSize
+        binding.textYoutube12.textSize = fontSize
+        binding.textYoutube13.textSize = fontSize
+        binding.textYoutube14.textSize = fontSize
+        binding.textYoutube15.textSize = fontSize
+        binding.textYoutube16.textSize = fontSize
+        binding.textYoutube17.textSize = fontSize
+        binding.textYoutube18.textSize = fontSize
+        binding.textYoutube19.textSize = fontSize
+        binding.textYoutube20.textSize = fontSize
+        binding.textYoutube21.textSize = fontSize
+        binding.textYoutube22.textSize = fontSize
+        binding.textYoutube23.textSize = fontSize
+        binding.textYoutube24.textSize = fontSize
+        binding.textYoutube25.textSize = fontSize
+        binding.textYoutube26.textSize = fontSize
+        binding.textYoutube27.textSize = fontSize
+        binding.textYoutube28.textSize = fontSize
+        binding.textYoutube29.textSize = fontSize
+        binding.textYoutube30.textSize = fontSize
+
+        // LINE message cards
+        binding.textLineMsg1.textSize = fontSize
+        binding.textLineMsg2.textSize = fontSize
+        binding.textLineMsg3.textSize = fontSize
+        binding.textLineMsg4.textSize = fontSize
+        binding.textLineMsg5.textSize = fontSize
+        binding.textLineMsg6.textSize = fontSize
+        binding.textLineMsg7.textSize = fontSize
+        binding.textLineMsg8.textSize = fontSize
+        binding.textLineMsg9.textSize = fontSize
+        binding.textLineMsg10.textSize = fontSize
+        binding.textLineMsg11.textSize = fontSize
+        binding.textLineMsg12.textSize = fontSize
+        binding.textLineMsg13.textSize = fontSize
+        binding.textLineMsg14.textSize = fontSize
+        binding.textLineMsg15.textSize = fontSize
+    }
+
+    private fun setupClickListeners(slots: List<SlotData>) {
+        // YouTube 按鈕 (slot 1-30) - 統一處理
         for (i in 1..30) {
-            val index = i - 1
+            val slotIndex = i - 1
             val cardId = resources.getIdentifier("cardYoutube$i", "id", packageName)
             val card = binding.root.findViewById<androidx.cardview.widget.CardView>(cardId)
             card?.setOnClickListener {
-                if (editMode) handleCardClick("cardYoutube_$i", "cardYoutube", i)
-                else openYouTube(youtubeSlots[index].second)
+                if (editMode) handleCardClick("cardYoutube_$i", "slot", i)
+                else handleSlotClick(slots[slotIndex])
             }
             card?.setOnLongClickListener {
-                showYouTubeEditDialog(i, youtubeSlots[index].first, youtubeSlots[index].second) { name, id -> saveYouTube(i, name, id) }
+                showSlotEditDialog(i, slots[slotIndex]) { name, url -> saveSlot(i, name, url) }
+                true
+            }
+        }
+
+        // LINE 訊息按鈕 (slot 31-45) - 統一處理
+        for (i in 31..45) {
+            val slotIndex = i - 1
+            val lineIndex = i - 30  // 1-15
+            val cardId = resources.getIdentifier("cardLineMsg$lineIndex", "id", packageName)
+            val card = binding.root.findViewById<androidx.cardview.widget.CardView>(cardId)
+            card?.setOnClickListener {
+                if (editMode) handleCardClick("cardLineMsg_$lineIndex", "slot", i)
+                else handleSlotClick(slots[slotIndex])
+            }
+            card?.setOnLongClickListener {
+                showSlotEditDialog(i, slots[slotIndex]) { name, url -> saveSlot(i, name, url) }
                 true
             }
         }
@@ -188,8 +245,61 @@ class MainActivity : AppCompatActivity() {
         binding.cardSettings.setOnClickListener { openSettings() }
     }
 
+    // 處理統一槽位的點擊
+    private fun handleSlotClick(slot: SlotData) {
+        when {
+            slot.isRichlink -> openYouTube(slot.url)
+            slot.isLineMsg -> sendLineMsg(slot.name)
+            else -> Toast.makeText(this, "請先長按設定內容", Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    // 儲存統一槽位
+    private fun saveSlot(index: Int, name: String, url: String) {
+        prefs.edit()
+            .putString(SettingsActivity.getSlotNameKey(index), name)
+            .putString(SettingsActivity.getSlotUrlKey(index), url)
+            .apply()
+        DebugLog.i("MainActivity", "Slot $index saved: $name | $url")
+    }
+
+    // 統一編輯對話框
+    private fun showSlotEditDialog(index: Int, slot: SlotData, onSave: (String, String) -> Unit) {
+        val layout = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(40, 20, 40, 20)
+        }
+
+        val nameInput = EditText(this).apply {
+            setText(slot.name)
+            hint = "名稱/訊息"
+        }
+        val urlInput = EditText(this).apply {
+            setText(slot.url)
+            hint = "URL (留空為 LINE 訊息)"
+        }
+
+        layout.addView(nameInput)
+        layout.addView(urlInput)
+
+        AlertDialog.Builder(this)
+            .setTitle("設定捷徑 ${index}")
+            .setMessage("名稱：LINE 訊息\n名稱 + URL：richlink")
+            .setView(layout)
+            .setPositiveButton("儲存") { _, _ ->
+                val name = nameInput.text.toString().trim()
+                val url = urlInput.text.toString().trim()
+                if (name.isNotBlank()) {
+                    onSave(name, url)
+                    loadAndBindData()
+                }
+            }
+            .setNegativeButton("取消", null)
+            .show()
+    }
+
     private fun openSettings() {
-        startActivity(Intent(this, SettingsActivity::class.java))
+        startActivityForResult(Intent(this, SettingsActivity::class.java), REQUEST_SETTINGS)
     }
 
     private fun toggleEditMode() {
@@ -231,9 +341,12 @@ class MainActivity : AppCompatActivity() {
             updateCardSelectionUI()
         } else {
             // Second selection - swap
-            val firstType = firstSelectedCard!!.substringBeforeLast("_")
-            val firstIndex = firstSelectedCard!!.substringAfterLast("_").toIntOrNull() ?: 0
-            swapCards(firstType, firstIndex, type, index)
+            val firstCardId = firstSelectedCard!!
+            val slot1Index = getSlotIndexFromCardId(firstCardId)
+            val slot2Index = getSlotIndexFromCardId(cardId)
+            if (slot1Index > 0 && slot2Index > 0) {
+                swapCards(slot1Index, slot2Index)
+            }
             firstSelectedCard = null
             selectedCards.clear()
             editMode = false
@@ -242,29 +355,36 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun swapCards(type1: String, index1: Int, type2: String, index2: Int) {
-        when {
-            type1 == "cardLineMsg" && type2 == "cardLineMsg" -> {
-                val msg1 = prefs.getString(SettingsActivity.getLineMsgKey(index1), "") ?: ""
-                val msg2 = prefs.getString(SettingsActivity.getLineMsgKey(index2), "") ?: ""
-                prefs.edit()
-                    .putString(SettingsActivity.getLineMsgKey(index1), msg2)
-                    .putString(SettingsActivity.getLineMsgKey(index2), msg1)
-                    .apply()
+    // 從卡片 ID 轉換為槽位索引
+    private fun getSlotIndexFromCardId(cardId: String): Int {
+        return when {
+            cardId.startsWith("cardYoutube_") -> {
+                val num = cardId.substringAfter("cardYoutube_").toIntOrNull() ?: 0
+                num  // slot 1-30
             }
-            type1 == "cardYoutube" && type2 == "cardYoutube" -> {
-                val name1 = prefs.getString("youtube_name_$index1", "") ?: ""
-                val id1 = prefs.getString("youtube_id_$index1", "") ?: ""
-                val name2 = prefs.getString("youtube_name_$index2", "") ?: ""
-                val id2 = prefs.getString("youtube_id_$index2", "") ?: ""
-                prefs.edit()
-                    .putString("youtube_name_$index1", name2)
-                    .putString("youtube_id_$index1", id2)
-                    .putString("youtube_name_$index2", name1)
-                    .putString("youtube_id_$index2", id1)
-                    .apply()
+            cardId.startsWith("cardLineMsg_") -> {
+                val num = cardId.substringAfter("cardLineMsg_").toIntOrNull() ?: 0
+                30 + num  // slot 31-45
             }
+            else -> 0
         }
+    }
+
+    // 統一的 swapCards - 所有槽位都可以交換
+    private fun swapCards(slot1Index: Int, slot2Index: Int) {
+        val name1 = prefs.getString(SettingsActivity.getSlotNameKey(slot1Index), "") ?: ""
+        val url1 = prefs.getString(SettingsActivity.getSlotUrlKey(slot1Index), "") ?: ""
+        val name2 = prefs.getString(SettingsActivity.getSlotNameKey(slot2Index), "") ?: ""
+        val url2 = prefs.getString(SettingsActivity.getSlotUrlKey(slot2Index), "") ?: ""
+
+        prefs.edit()
+            .putString(SettingsActivity.getSlotNameKey(slot1Index), name2)
+            .putString(SettingsActivity.getSlotUrlKey(slot1Index), url2)
+            .putString(SettingsActivity.getSlotNameKey(slot2Index), name1)
+            .putString(SettingsActivity.getSlotUrlKey(slot2Index), url1)
+            .apply()
+
+        DebugLog.i("MainActivity", "Swapped slot $slot1Index with slot $slot2Index")
         loadAndBindData()
     }
 
@@ -502,6 +622,10 @@ class MainActivity : AppCompatActivity() {
 
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == REQUEST_SETTINGS && resultCode == RESULT_OK) {
+            recreate()
+            return
+        }
         if (requestCode == REQUEST_PICK_WIDGET && resultCode == RESULT_OK) {
             val appWidgetId = data?.getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, AppWidgetManager.INVALID_APPWIDGET_ID)
                 ?: AppWidgetManager.INVALID_APPWIDGET_ID
@@ -579,11 +703,6 @@ class MainActivity : AppCompatActivity() {
             .show()
     }
 
-    private fun saveLineMsg(index: Int, message: String) {
-        prefs.edit().putString(SettingsActivity.getLineMsgKey(index), message).apply()
-        DebugLog.i("MainActivity", "LINE訊息$index 已儲存: $message")
-    }
-
     private fun saveLocation(index: Int, name: String, lat: String, lng: String, addr: String = "") {
         prefs.edit().apply {
             putString(SettingsActivity.getLocNameKey(index), name)
@@ -619,18 +738,54 @@ class MainActivity : AppCompatActivity() {
         else -> ""
     }
 
-    private fun getDefaultYouTubeId(i: Int) = when(i) {
-        1 -> "dQw4w9WgXcQ"
-        else -> ""
-    }
-
-    private fun saveYouTube(index: Int, name: String, videoId: String) {
-        prefs.edit().apply {
-            putString("youtube_name_$index", name)
-            putString("youtube_id_$index", videoId)
-            apply()
-        }
-        DebugLog.i("MainActivity", "YouTube $index 已儲存: $name ($videoId)")
+    // 統一槽位預設值（1-30 YouTube, 31-45 LINE）
+    private fun getDefaultSlotName(i: Int) = when(i) {
+        1 -> "richlink 1"
+        2 -> "richlink 2"
+        3 -> "richlink 3"
+        4 -> "richlink 4"
+        5 -> "richlink 5"
+        6 -> "richlink 6"
+        7 -> "richlink 7"
+        8 -> "richlink 8"
+        9 -> "richlink 9"
+        10 -> "richlink 10"
+        11 -> "richlink 11"
+        12 -> "richlink 12"
+        13 -> "richlink 13"
+        14 -> "richlink 14"
+        15 -> "richlink 15"
+        16 -> "richlink 16"
+        17 -> "richlink 17"
+        18 -> "richlink 18"
+        19 -> "richlink 19"
+        20 -> "richlink 20"
+        21 -> "richlink 21"
+        22 -> "richlink 22"
+        23 -> "richlink 23"
+        24 -> "richlink 24"
+        25 -> "richlink 25"
+        26 -> "richlink 26"
+        27 -> "richlink 27"
+        28 -> "richlink 28"
+        29 -> "richlink 29"
+        30 -> "richlink 30"
+        31 -> "請幫我開門"  // LINE
+        32 -> "我到了"     // LINE
+        33 -> "訊息33"
+        34 -> "訊息34"
+        35 -> "訊息35"
+        36 -> "訊息36"
+        37 -> "訊息37"
+        38 -> "訊息38"
+        39 -> "訊息39"
+        40 -> "訊息40"
+        41 -> "訊息41"
+        42 -> "訊息42"
+        43 -> "訊息43"
+        44 -> "訊息44"
+        45 -> "訊息45"
+        else -> "slot $i"
     }
 
     private fun openYouTube(videoIdOrUrl: String) {
@@ -658,40 +813,5 @@ class MainActivity : AppCompatActivity() {
             Toast.makeText(this, "無法開啟", Toast.LENGTH_SHORT).show()
             DebugLog.e("MainActivity", "開啟失敗", e)
         }
-    }
-
-    private fun showYouTubeEditDialog(index: Int, currentName: String, currentVideoId: String, onSave: (String, String) -> Unit) {
-        val layout = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            setPadding(40, 20, 40, 20)
-        }
-
-        val nameInput = EditText(this).apply {
-            setText(currentName)
-            hint = "自訂標題"
-        }
-
-        val videoInput = EditText(this).apply {
-            setText(currentVideoId)
-            hint = "YouTube 影片 ID 或完整網址"
-        }
-
-        layout.addView(nameInput)
-        layout.addView(videoInput)
-
-        AlertDialog.Builder(this)
-            .setTitle("設定 richlink $index")
-            .setMessage("貼入 richlink 完整網址")
-            .setView(layout)
-            .setPositiveButton("儲存") { _, _ ->
-                val name = nameInput.text.toString().trim()
-                val videoId = videoInput.text.toString().trim()
-                if (name.isNotBlank()) {
-                    onSave(name, videoId)
-                    loadAndBindData()
-                }
-            }
-            .setNegativeButton("取消", null)
-            .show()
     }
 }
