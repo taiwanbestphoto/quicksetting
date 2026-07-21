@@ -133,6 +133,10 @@
                 <RadioButton android:id="@+id/radioHotspot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="8dp" />
                 <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="熱點開關" />
             </TableRow>
+            <TableRow android:padding="4dp">
+                <RadioButton android:id="@+id/radioGrid25" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="8dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20格快捷網格 (5x4)" />
+            </TableRow>
         </TableLayout>
 
         <com.google.android.material.button.MaterialButton

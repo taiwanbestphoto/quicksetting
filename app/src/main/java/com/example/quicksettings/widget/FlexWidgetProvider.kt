@@ -13,7 +13,7 @@ import android.util.Log
 import com.example.quicksettings.SettingsActivity
 import com.example.quicksettings.R
 
-class FlexWidgetProvider : AppWidgetProvider() {
+open class FlexWidgetProvider : AppWidgetProvider() {
     companion object {
         private const val TAG = "FlexWidget"
         const val PREFS_NAME = "widget_prefs"
@@ -80,6 +80,15 @@ class FlexWidgetProvider : AppWidgetProvider() {
         const val TYPE_LOC_5 = "loc_5"
         const val TYPE_LOC_6 = "loc_6"
 
+        const val TYPE_GRID_25 = "grid_25"
+
+        const val ACTION_GRID_CLICK = "com.example.quicksettings.ACTION_GRID_CLICK"
+        const val EXTRA_APPWIDGET_ID = "appWidgetId"
+        const val EXTRA_SLOT_INDEX = "slot_index"
+        const val EXTRA_SLOT_NAME = "slot_name"
+        const val EXTRA_SLOT_URL = "slot_url"
+        const val EXTRA_IS_LINE_MSG = "is_line_msg"
+
         fun updateWidget(context: Context, appWidgetManager: AppWidgetManager, appWidgetId: Int) {
             val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             val type = prefs.getString(KEY_WIDGET_TYPE + appWidgetId, TYPE_DEVELOPER) ?: TYPE_DEVELOPER
@@ -87,6 +96,7 @@ class FlexWidgetProvider : AppWidgetProvider() {
 
             val layoutRes = when (type) {
                 TYPE_LOC_1, TYPE_LOC_2, TYPE_LOC_3, TYPE_LOC_4, TYPE_LOC_5, TYPE_LOC_6 -> R.layout.widget_button_loc
+                TYPE_GRID_25 -> R.layout.widget_grid_25
                 else -> R.layout.widget_button
             }
             val views = RemoteViews(context.packageName, layoutRes)
@@ -150,16 +160,40 @@ class FlexWidgetProvider : AppWidgetProvider() {
                 TYPE_LOC_6 -> getLocName(context, 6)
                 else -> "快捷設定"
             }
-            views.setTextViewText(R.id.widget_name, name)
+            // Skip widget_name setup for grid widget (it uses RemoteViews adapter)
+            if (type != TYPE_GRID_25) {
+                views.setTextViewText(R.id.widget_name, name)
 
-            val intent = createActionIntent(context, type)
-            val pendingIntent = PendingIntent.getActivity(
-                context,
-                appWidgetId,
-                intent,
-                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
-            )
-            views.setOnClickPendingIntent(R.id.widget_container, pendingIntent)
+                val intent = createActionIntent(context, type)
+                val pendingIntent = PendingIntent.getActivity(
+                    context,
+                    appWidgetId,
+                    intent,
+                    PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+                )
+                views.setOnClickPendingIntent(R.id.widget_container, pendingIntent)
+            }
+
+            // Handle grid widget - set up RemoteViews adapter
+            if (type == TYPE_GRID_25) {
+                val serviceIntent = Intent(context, GridWidgetServiceImpl::class.java).apply {
+                    putExtra(EXTRA_APPWIDGET_ID, appWidgetId)
+                }
+                views.setRemoteAdapter(R.id.widget_grid, serviceIntent)
+
+                // Set up pending intent template for grid item clicks
+                val templateIntent = Intent(context, FlexWidgetProvider::class.java).apply {
+                    action = ACTION_GRID_CLICK
+                    setClassName(context.packageName, FlexWidgetProvider::class.java.name)
+                }
+                val pendingIntent = PendingIntent.getBroadcast(
+                    context,
+                    appWidgetId,
+                    templateIntent,
+                    PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_MUTABLE
+                )
+                views.setPendingIntentTemplate(R.id.widget_grid, pendingIntent)
+            }
 
             appWidgetManager.updateAppWidget(appWidgetId, views)
         }
@@ -427,6 +461,36 @@ class FlexWidgetProvider : AppWidgetProvider() {
     override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
         for (appWidgetId in appWidgetIds) {
             updateWidget(context, appWidgetManager, appWidgetId)
+        }
+    }
+
+    override fun onReceive(context: Context, intent: Intent) {
+        super.onReceive(context, intent)
+
+        if (intent.action == ACTION_GRID_CLICK) {
+            val slotIndex = intent.getIntExtra(EXTRA_SLOT_INDEX, -1)
+            val slotName = intent.getStringExtra(EXTRA_SLOT_NAME) ?: ""
+            val slotUrl = intent.getStringExtra(EXTRA_SLOT_URL) ?: ""
+            val isLineMsg = intent.getBooleanExtra(EXTRA_IS_LINE_MSG, false)
+
+            if (slotIndex > 0) {
+                val clickIntent = when {
+                    slotName.isNotBlank() && slotUrl.isBlank() -> {
+                        // LINE message
+                        Intent(Intent.ACTION_VIEW, Uri.parse("line://msg/text/${Uri.encode(slotName)}"))
+                    }
+                    slotName.isNotBlank() && slotUrl.isNotBlank() -> {
+                        // richlink
+                        Intent(Intent.ACTION_VIEW, Uri.parse(slotUrl))
+                    }
+                    else -> {
+                        Intent(context, SettingsActivity::class.java)
+                    }
+                }.apply {
+                    addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                }
+                context.startActivity(clickIntent)
+            }
         }
     }
 }

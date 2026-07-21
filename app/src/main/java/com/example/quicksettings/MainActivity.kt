@@ -62,6 +62,9 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun loadAndBindData() {
+        // 遷移舊格式資料到新格式（如果還沒遷移過）
+        migrateOldDataIfNeeded()
+
         // 統一槽位 1-45
         // 1-30: YouTube/richlink
         // 31-45: LINE 訊息
@@ -261,6 +264,7 @@ class MainActivity : AppCompatActivity() {
             .putString(SettingsActivity.getSlotUrlKey(index), url)
             .apply()
         DebugLog.i("MainActivity", "Slot $index saved: $name | $url")
+        notifyGridWidgets()
     }
 
     // 統一編輯對話框
@@ -289,10 +293,8 @@ class MainActivity : AppCompatActivity() {
             .setPositiveButton("儲存") { _, _ ->
                 val name = nameInput.text.toString().trim()
                 val url = urlInput.text.toString().trim()
-                if (name.isNotBlank()) {
-                    onSave(name, url)
-                    loadAndBindData()
-                }
+                onSave(name, url)
+                loadAndBindData()
             }
             .setNegativeButton("取消", null)
             .show()
@@ -347,10 +349,9 @@ class MainActivity : AppCompatActivity() {
             if (slot1Index > 0 && slot2Index > 0) {
                 swapCards(slot1Index, slot2Index)
             }
+            // Stay in edit mode for continuous swapping
             firstSelectedCard = null
             selectedCards.clear()
-            editMode = false
-            binding.btnEditMode.text = "編輯"
             updateCardSelectionUI()
         }
     }
@@ -386,6 +387,22 @@ class MainActivity : AppCompatActivity() {
 
         DebugLog.i("MainActivity", "Swapped slot $slot1Index with slot $slot2Index")
         loadAndBindData()
+        notifyGridWidgets()
+    }
+
+    // 通知所有 5x5 網格 Widget 更新
+    private fun notifyGridWidgets() {
+        val appWidgetManager = AppWidgetManager.getInstance(this)
+        val gridProvider = ComponentName(this, com.example.quicksettings.widget.Grid25WidgetProvider::class.java)
+        val gridWidgetIds = appWidgetManager.getAppWidgetIds(gridProvider)
+        if (gridWidgetIds.isNotEmpty()) {
+            val intent = Intent(AppWidgetManager.ACTION_APPWIDGET_UPDATE).apply {
+                component = gridProvider
+                putExtra(AppWidgetManager.EXTRA_APPWIDGET_IDS, gridWidgetIds)
+            }
+            sendBroadcast(intent)
+            DebugLog.i("MainActivity", "Notified ${gridWidgetIds.size} grid widgets to update")
+        }
     }
 
     private fun openDeveloperSettings() {
@@ -736,6 +753,47 @@ class MainActivity : AppCompatActivity() {
         1 -> "121.193027"
         2 -> "121.17058151291108"
         else -> ""
+    }
+
+    // 遷移舊格式資料到新格式（如果還沒遷移過）
+    private fun migrateOldDataIfNeeded() {
+        val migrated = prefs.getBoolean("data_migrated_to_slots", false)
+        if (migrated) return
+
+        val editor = prefs.edit()
+
+        // 遷移 LINE 訊息 (line_msg_1-15 -> slot_name_31-45)
+        for (i in 1..15) {
+            val oldKey = "line_msg_$i"
+            val newNameKey = SettingsActivity.getSlotNameKey(30 + i)
+            val oldValue = prefs.getString(oldKey, null)
+            if (oldValue != null && oldValue.isNotBlank()) {
+                editor.putString(newNameKey, oldValue)
+                DebugLog.i("MainActivity", "Migrated line_msg_$i -> $newNameKey: $oldValue")
+            }
+        }
+
+        // 遷移 YouTube 名稱 (youtube_name_1-30 -> slot_name_1-30)
+        for (i in 1..30) {
+            val oldNameKey = "youtube_name_$i"
+            val oldIdKey = "youtube_id_$i"
+            val newNameKey = SettingsActivity.getSlotNameKey(i)
+            val newUrlKey = SettingsActivity.getSlotUrlKey(i)
+            val oldName = prefs.getString(oldNameKey, null)
+            val oldId = prefs.getString(oldIdKey, null)
+            if (oldName != null && oldName.isNotBlank()) {
+                editor.putString(newNameKey, oldName)
+                if (oldId.isNullOrBlank()) {
+                    editor.putString(newUrlKey, "")
+                } else {
+                    editor.putString(newUrlKey, oldId)
+                }
+                DebugLog.i("MainActivity", "Migrated youtube_$i -> slot $i: $oldName / $oldId")
+            }
+        }
+
+        editor.putBoolean("data_migrated_to_slots", true)
+        editor.apply()
     }
 
     // 統一槽位預設值（1-30 YouTube, 31-45 LINE）

@@ -64,7 +64,8 @@ class WidgetConfigActivity : Activity() {
             R.id.radioNavigation to FlexWidgetProvider.TYPE_NAVIGATION,
             R.id.radioAccessibility to FlexWidgetProvider.TYPE_ACCESSIBILITY,
             R.id.radioBacktap to FlexWidgetProvider.TYPE_BACKTAP,
-            R.id.radioHotspot to FlexWidgetProvider.TYPE_HOTSPOT
+            R.id.radioHotspot to FlexWidgetProvider.TYPE_HOTSPOT,
+            R.id.radioGrid25 to FlexWidgetProvider.TYPE_GRID_25
         )
         for ((radioId, widgetType) in systemTypes) {
             if (findViewById<RadioButton>(radioId).isChecked) {

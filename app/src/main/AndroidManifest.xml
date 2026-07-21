@@ -41,6 +41,18 @@
                 android:resource="@xml/widget_flex" />
         </receiver>
 
+        <!-- 25格網格 Widget -->
+        <receiver
+            android:name=".widget.Grid25WidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_grid25" />
+        </receiver>
+
         <!-- Widget 設定 Activity -->
         <activity
             android:name=".widget.WidgetConfigActivity"
@@ -51,7 +63,13 @@
             </intent-filter>
         </activity>
 
-        
+        <!-- Grid Widget RemoteViews Service -->
+        <service
+            android:name=".widget.GridWidgetServiceImpl"
+            android:exported="false"
+            android.permission="android.permission.BIND_REMOTEVIEWS" />
+
+
         <!-- FileProvider for sharing screenshots -->
         <provider
             android:name="androidx.core.content.FileProvider"
